@@ -1,8 +1,8 @@
 {
   "meta": {
     "label": "Public data snapshot",
-    "updatedAt": "2026-12-07",
-    "generatedAt": "2026-12-10",
+    "updatedAt": "2026-12-14",
+    "generatedAt": "2026-12-14",
     "maxAgeDays": 15,
     "isDemo": false,
     "recentWindowDays": 120,
@@ -25,10 +25,10 @@
       "name": "Elena Rybakina",
       "rank": 1,
       "age": 27.3,
-      "elo": 2159.3,
-      "hardElo": 2143.2,
-      "clayElo": 2020.0,
-      "grassElo": 1902.3,
+      "elo": 2159.6,
+      "hardElo": 2143.5,
+      "clayElo": 2020.2,
+      "grassElo": 1902.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -78,10 +78,10 @@
       "name": "Mirra Andreeva",
       "rank": 2,
       "age": 19.5,
-      "elo": 2111.8,
-      "hardElo": 2065.2,
+      "elo": 2111.7,
+      "hardElo": 2065.1,
       "clayElo": 2053.4,
-      "grassElo": 1825.5,
+      "grassElo": 1825.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -290,7 +290,7 @@
       "name": "Elina Svitolina",
       "rank": 6,
       "age": 32.1,
-      "elo": 2040.1,
+      "elo": 2040.2,
       "hardElo": 1981.9,
       "clayElo": 1979.6,
       "grassElo": 1827.5,
@@ -449,10 +449,10 @@
       "name": "Iga Swiatek",
       "rank": 9,
       "age": 25.3,
-      "elo": 1986.6,
-      "hardElo": 1947.1,
-      "clayElo": 1916.9,
-      "grassElo": 1815.2,
+      "elo": 2091.6,
+      "hardElo": 2052.1,
+      "clayElo": 2021.9,
+      "grassElo": 1920.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -558,7 +558,7 @@
       "elo": 1993.7,
       "hardElo": 1954.2,
       "clayElo": 1892.2,
-      "grassElo": 1750.9,
+      "grassElo": 1750.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -608,10 +608,10 @@
       "name": "Maja Chwalinska",
       "rank": 12,
       "age": 25.0,
-      "elo": 1886.1,
-      "hardElo": 1838.8,
-      "clayElo": 1827.3,
-      "grassElo": 1613.6,
+      "elo": 1886.4,
+      "hardElo": 1839.4,
+      "clayElo": 1827.4,
+      "grassElo": 1613.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -661,10 +661,10 @@
       "name": "Iva Jovic",
       "rank": 13,
       "age": 18.8,
-      "elo": 1854.1,
-      "hardElo": 1800.7,
-      "clayElo": 1717.0,
-      "grassElo": 1738.0,
+      "elo": 1953.9,
+      "hardElo": 1900.4,
+      "clayElo": 1816.9,
+      "grassElo": 1837.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -714,10 +714,10 @@
       "name": "Elise Mertens",
       "rank": 14,
       "age": 30.9,
-      "elo": 1903.6,
-      "hardElo": 1845.1,
-      "clayElo": 1815.9,
-      "grassElo": 1780.3,
+      "elo": 1903.4,
+      "hardElo": 1844.9,
+      "clayElo": 1815.8,
+      "grassElo": 1780.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -767,10 +767,10 @@
       "name": "Alexandra Eala",
       "rank": 15,
       "age": 21.4,
-      "elo": 1951.4,
-      "hardElo": 1897.9,
-      "clayElo": 1705.3,
-      "grassElo": 1834.0,
+      "elo": 1951.9,
+      "hardElo": 1898.6,
+      "clayElo": 1705.5,
+      "grassElo": 1834.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -820,10 +820,10 @@
       "name": "Sorana Cirstea",
       "rank": 16,
       "age": 36.5,
-      "elo": 1921.7,
-      "hardElo": 1875.7,
-      "clayElo": 1838.3,
-      "grassElo": 1685.5,
+      "elo": 1921.4,
+      "hardElo": 1875.5,
+      "clayElo": 1838.2,
+      "grassElo": 1685.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -873,7 +873,7 @@
       "name": "Naomi Osaka",
       "rank": 17,
       "age": 29.0,
-      "elo": 2008.0,
+      "elo": 2007.9,
       "hardElo": 1945.9,
       "clayElo": 1896.4,
       "grassElo": 1833.0,
@@ -926,10 +926,10 @@
       "name": "Leylah Fernandez",
       "rank": 18,
       "age": 24.1,
-      "elo": 1909.8,
-      "hardElo": 1885.2,
-      "clayElo": 1754.1,
-      "grassElo": 1693.9,
+      "elo": 1909.3,
+      "hardElo": 1884.9,
+      "clayElo": 1753.9,
+      "grassElo": 1693.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -979,10 +979,10 @@
       "name": "Madison Keys",
       "rank": 19,
       "age": 31.5,
-      "elo": 1866.7,
-      "hardElo": 1803.9,
-      "clayElo": 1781.2,
-      "grassElo": 1734.6,
+      "elo": 1971.7,
+      "hardElo": 1908.9,
+      "clayElo": 1886.2,
+      "grassElo": 1839.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -1032,10 +1032,10 @@
       "name": "Belinda Bencic",
       "rank": 20,
       "age": 29.6,
-      "elo": 1849.4,
-      "hardElo": 1803.5,
-      "clayElo": 1729.4,
-      "grassElo": 1684.1,
+      "elo": 1949.5,
+      "hardElo": 1903.6,
+      "clayElo": 1829.4,
+      "grassElo": 1784.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -1138,10 +1138,10 @@
       "name": "Qinwen Zheng",
       "rank": 22,
       "age": 23.9,
-      "elo": 1858.7,
-      "hardElo": 1837.9,
-      "clayElo": 1759.7,
-      "grassElo": 1617.8,
+      "elo": 1960.5,
+      "hardElo": 1939.1,
+      "clayElo": 1865.5,
+      "grassElo": 1668.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -1191,10 +1191,10 @@
       "name": "Amanda Anisimova",
       "rank": 23,
       "age": 24.9,
-      "elo": 1924.4,
-      "hardElo": 1884.4,
-      "clayElo": 1744.3,
-      "grassElo": 1763.0,
+      "elo": 1949.4,
+      "hardElo": 1909.4,
+      "clayElo": 1769.3,
+      "grassElo": 1788.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -1244,10 +1244,10 @@
       "name": "Marie Bouzkova",
       "rank": 24,
       "age": 28.2,
-      "elo": 1893.0,
-      "hardElo": 1835.7,
-      "clayElo": 1810.7,
-      "grassElo": 1773.1,
+      "elo": 1892.8,
+      "hardElo": 1835.5,
+      "clayElo": 1810.6,
+      "grassElo": 1772.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -1297,9 +1297,9 @@
       "name": "Jelena Ostapenko",
       "rank": 25,
       "age": 29.3,
-      "elo": 1852.7,
+      "elo": 1852.6,
       "hardElo": 1795.2,
-      "clayElo": 1807.2,
+      "clayElo": 1807.1,
       "grassElo": 1769.1,
       "recent": {
         "wins": 0,
@@ -1350,10 +1350,10 @@
       "name": "Anna Kalinskaya",
       "rank": 26,
       "age": 27.8,
-      "elo": 1809.4,
-      "hardElo": 1763.6,
-      "clayElo": 1703.2,
-      "grassElo": 1654.7,
+      "elo": 1914.0,
+      "hardElo": 1868.2,
+      "clayElo": 1808.0,
+      "grassElo": 1737.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -1509,10 +1509,10 @@
       "name": "Maria Sakkari",
       "rank": 29,
       "age": 31.2,
-      "elo": 1853.1,
-      "hardElo": 1824.8,
-      "clayElo": 1774.8,
-      "grassElo": 1670.9,
+      "elo": 1852.6,
+      "hardElo": 1824.3,
+      "clayElo": 1774.5,
+      "grassElo": 1670.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -1562,8 +1562,8 @@
       "name": "Nikola Bartunkova",
       "rank": 30,
       "age": 20.6,
-      "elo": 1879.7,
-      "hardElo": 1827.3,
+      "elo": 1879.8,
+      "hardElo": 1827.4,
       "clayElo": 1731.8,
       "grassElo": 1739.8,
       "recent": {
@@ -1615,10 +1615,10 @@
       "name": "Ann Li",
       "rank": 31,
       "age": 26.4,
-      "elo": 1865.7,
-      "hardElo": 1818.1,
-      "clayElo": 1772.8,
-      "grassElo": 1616.9,
+      "elo": 1865.9,
+      "hardElo": 1818.4,
+      "clayElo": 1773.0,
+      "grassElo": 1617.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -1668,10 +1668,10 @@
       "name": "Ekaterina Alexandrova",
       "rank": 32,
       "age": 31.9,
-      "elo": 1875.1,
-      "hardElo": 1834.5,
-      "clayElo": 1752.1,
-      "grassElo": 1756.0,
+      "elo": 1875.5,
+      "hardElo": 1834.9,
+      "clayElo": 1752.3,
+      "grassElo": 1756.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -1721,10 +1721,10 @@
       "name": "Sara Bejlek",
       "rank": 33,
       "age": 20.7,
-      "elo": 1840.6,
-      "hardElo": 1813.8,
-      "clayElo": 1756.2,
-      "grassElo": 1547.9,
+      "elo": 1840.9,
+      "hardElo": 1814.2,
+      "clayElo": 1756.3,
+      "grassElo": 1548.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -1774,10 +1774,10 @@
       "name": "Diane Parry",
       "rank": 34,
       "age": 24.2,
-      "elo": 1741.1,
-      "hardElo": 1676.9,
-      "clayElo": 1684.0,
-      "grassElo": 1650.2,
+      "elo": 1740.3,
+      "hardElo": 1676.5,
+      "clayElo": 1683.6,
+      "grassElo": 1649.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -1827,10 +1827,10 @@
       "name": "Jasmine Paolini",
       "rank": 35,
       "age": 30.8,
-      "elo": 1838.8,
-      "hardElo": 1794.0,
-      "clayElo": 1773.0,
-      "grassElo": 1702.9,
+      "elo": 1838.5,
+      "hardElo": 1793.6,
+      "clayElo": 1772.8,
+      "grassElo": 1702.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -1881,8 +1881,8 @@
       "rank": 36,
       "age": 25.0,
       "elo": 1744.8,
-      "hardElo": 1700.6,
-      "clayElo": 1726.5,
+      "hardElo": 1700.5,
+      "clayElo": 1726.4,
       "grassElo": 1522.4,
       "recent": {
         "wins": 0,
@@ -1934,7 +1934,7 @@
       "rank": 37,
       "age": 22.4,
       "elo": 1749.1,
-      "hardElo": 1728.5,
+      "hardElo": 1728.6,
       "clayElo": 1561.2,
       "grassElo": 1576.5,
       "recent": {
@@ -1986,9 +1986,9 @@
       "name": "Xin Yu Wang",
       "rank": 38,
       "age": 25.1,
-      "elo": 1734.6,
-      "hardElo": 1689.2,
-      "clayElo": 1620.6,
+      "elo": 1734.5,
+      "hardElo": 1689.4,
+      "clayElo": 1620.5,
       "grassElo": 1679.6,
       "recent": {
         "wins": 0,
@@ -2039,10 +2039,10 @@
       "name": "Donna Vekic",
       "rank": 39,
       "age": 30.2,
-      "elo": 1756.1,
-      "hardElo": 1692.4,
-      "clayElo": 1728.2,
-      "grassElo": 1693.2,
+      "elo": 1756.5,
+      "hardElo": 1692.8,
+      "clayElo": 1728.4,
+      "grassElo": 1693.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -2092,10 +2092,10 @@
       "name": "Liudmila Samsonova",
       "rank": 40,
       "age": 27.9,
-      "elo": 1793.9,
-      "hardElo": 1744.0,
-      "clayElo": 1727.5,
-      "grassElo": 1710.9,
+      "elo": 1793.8,
+      "hardElo": 1744.2,
+      "clayElo": 1727.4,
+      "grassElo": 1710.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -2198,10 +2198,10 @@
       "name": "Daria Snigur",
       "rank": 42,
       "age": 24.5,
-      "elo": 1778.7,
-      "hardElo": 1727.8,
-      "clayElo": 1623.2,
-      "grassElo": 1661.5,
+      "elo": 1779.4,
+      "hardElo": 1728.4,
+      "clayElo": 1623.5,
+      "grassElo": 1661.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -2251,63 +2251,10 @@
       "name": "Magda Linette",
       "rank": 43,
       "age": 34.7,
-      "elo": 1780.2,
-      "hardElo": 1731.6,
-      "clayElo": 1739.7,
-      "grassElo": 1633.9,
-      "recent": {
-        "wins": 0,
-        "losses": 0
-      },
-      "h2h": {},
-      "highLevelMatches": 0,
-      "surfaceRecords": {
-        "hard": {
-          "wins": 0,
-          "losses": 0
-        },
-        "clay": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grass": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "levelRecords": {
-        "250": {
-          "wins": 0,
-          "losses": 0
-        },
-        "500": {
-          "wins": 0,
-          "losses": 0
-        },
-        "1000": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grand_slam": {
-          "wins": 0,
-          "losses": 0
-        },
-        "finals": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "rankMissing": 0,
-      "ageMissing": 0
-    },
-    {
-      "name": "Cristina Bucsa",
-      "rank": 44,
-      "age": 28.8,
-      "elo": 1702.5,
-      "hardElo": 1670.2,
-      "clayElo": 1553.0,
-      "grassElo": 1584.0,
+      "elo": 1780.8,
+      "hardElo": 1732.6,
+      "clayElo": 1740.0,
+      "grassElo": 1634.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -2355,7 +2302,7 @@
     },
     {
       "name": "Hailey Baptiste",
-      "rank": 45,
+      "rank": 44,
       "age": 24.5,
       "elo": 1843.9,
       "hardElo": 1780.5,
@@ -2408,12 +2355,12 @@
     },
     {
       "name": "Katerina Siniakova",
-      "rank": 46,
+      "rank": 45,
       "age": 30.4,
-      "elo": 1873.6,
-      "hardElo": 1833.7,
-      "clayElo": 1736.0,
-      "grassElo": 1739.1,
+      "elo": 1873.1,
+      "hardElo": 1833.1,
+      "clayElo": 1735.7,
+      "grassElo": 1738.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -2461,12 +2408,65 @@
     },
     {
       "name": "Kimberly Birrell",
-      "rank": 47,
+      "rank": 46,
       "age": 28.4,
-      "elo": 1728.0,
-      "hardElo": 1706.5,
-      "clayElo": 1523.5,
-      "grassElo": 1582.4,
+      "elo": 1727.2,
+      "hardElo": 1705.6,
+      "clayElo": 1523.1,
+      "grassElo": 1582.0,
+      "recent": {
+        "wins": 0,
+        "losses": 0
+      },
+      "h2h": {},
+      "highLevelMatches": 0,
+      "surfaceRecords": {
+        "hard": {
+          "wins": 0,
+          "losses": 0
+        },
+        "clay": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grass": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "levelRecords": {
+        "250": {
+          "wins": 0,
+          "losses": 0
+        },
+        "500": {
+          "wins": 0,
+          "losses": 0
+        },
+        "1000": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grand_slam": {
+          "wins": 0,
+          "losses": 0
+        },
+        "finals": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "rankMissing": 0,
+      "ageMissing": 0
+    },
+    {
+      "name": "Cristina Bucsa",
+      "rank": 47,
+      "age": 28.8,
+      "elo": 1703.0,
+      "hardElo": 1670.8,
+      "clayElo": 1553.2,
+      "grassElo": 1584.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -2569,63 +2569,10 @@
       "name": "Katie Boulter",
       "rank": 49,
       "age": 30.2,
-      "elo": 1792.2,
-      "hardElo": 1754.8,
-      "clayElo": 1676.0,
-      "grassElo": 1697.1,
-      "recent": {
-        "wins": 0,
-        "losses": 0
-      },
-      "h2h": {},
-      "highLevelMatches": 0,
-      "surfaceRecords": {
-        "hard": {
-          "wins": 0,
-          "losses": 0
-        },
-        "clay": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grass": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "levelRecords": {
-        "250": {
-          "wins": 0,
-          "losses": 0
-        },
-        "500": {
-          "wins": 0,
-          "losses": 0
-        },
-        "1000": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grand_slam": {
-          "wins": 0,
-          "losses": 0
-        },
-        "finals": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "rankMissing": 0,
-      "ageMissing": 0
-    },
-    {
-      "name": "Sonay Kartal",
-      "rank": 50,
-      "age": 25.0,
-      "elo": 1904.6,
-      "hardElo": 1859.3,
-      "clayElo": 1617.7,
-      "grassElo": 1747.0,
+      "elo": 1791.7,
+      "hardElo": 1754.6,
+      "clayElo": 1675.7,
+      "grassElo": 1696.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -2673,12 +2620,65 @@
     },
     {
       "name": "Magdalena Frech",
-      "rank": 51,
+      "rank": 50,
       "age": 28.8,
-      "elo": 1740.5,
-      "hardElo": 1711.8,
-      "clayElo": 1655.3,
-      "grassElo": 1555.5,
+      "elo": 1740.8,
+      "hardElo": 1712.2,
+      "clayElo": 1655.5,
+      "grassElo": 1555.7,
+      "recent": {
+        "wins": 0,
+        "losses": 0
+      },
+      "h2h": {},
+      "highLevelMatches": 0,
+      "surfaceRecords": {
+        "hard": {
+          "wins": 0,
+          "losses": 0
+        },
+        "clay": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grass": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "levelRecords": {
+        "250": {
+          "wins": 0,
+          "losses": 0
+        },
+        "500": {
+          "wins": 0,
+          "losses": 0
+        },
+        "1000": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grand_slam": {
+          "wins": 0,
+          "losses": 0
+        },
+        "finals": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "rankMissing": 0,
+      "ageMissing": 0
+    },
+    {
+      "name": "Sonay Kartal",
+      "rank": 51,
+      "age": 25.0,
+      "elo": 1905.2,
+      "hardElo": 1859.7,
+      "clayElo": 1617.9,
+      "grassElo": 1747.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -2781,10 +2781,10 @@
       "name": "Lilli Tagger",
       "rank": 53,
       "age": 18.6,
-      "elo": 1813.1,
-      "hardElo": 1790.1,
-      "clayElo": 1656.5,
-      "grassElo": 1538.4,
+      "elo": 1812.6,
+      "hardElo": 1789.6,
+      "clayElo": 1656.3,
+      "grassElo": 1538.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -2834,63 +2834,10 @@
       "name": "Yuliia Starodubtseva",
       "rank": 54,
       "age": 26.6,
-      "elo": 1693.2,
-      "hardElo": 1627.8,
-      "clayElo": 1686.2,
-      "grassElo": 1547.9,
-      "recent": {
-        "wins": 0,
-        "losses": 0
-      },
-      "h2h": {},
-      "highLevelMatches": 0,
-      "surfaceRecords": {
-        "hard": {
-          "wins": 0,
-          "losses": 0
-        },
-        "clay": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grass": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "levelRecords": {
-        "250": {
-          "wins": 0,
-          "losses": 0
-        },
-        "500": {
-          "wins": 0,
-          "losses": 0
-        },
-        "1000": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grand_slam": {
-          "wins": 0,
-          "losses": 0
-        },
-        "finals": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "rankMissing": 0,
-      "ageMissing": 0
-    },
-    {
-      "name": "Anhelina Kalinina",
-      "rank": 55,
-      "age": 29.6,
-      "elo": 1741.1,
-      "hardElo": 1670.8,
-      "clayElo": 1750.3,
-      "grassElo": 1600.2,
+      "elo": 1693.9,
+      "hardElo": 1628.7,
+      "clayElo": 1686.6,
+      "grassElo": 1548.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -2938,12 +2885,12 @@
     },
     {
       "name": "Paula Badosa",
-      "rank": 56,
+      "rank": 55,
       "age": 28.9,
-      "elo": 1794.7,
-      "hardElo": 1740.4,
-      "clayElo": 1757.2,
-      "grassElo": 1647.2,
+      "elo": 1793.6,
+      "hardElo": 1738.8,
+      "clayElo": 1756.6,
+      "grassElo": 1646.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -2991,12 +2938,12 @@
     },
     {
       "name": "Clara Tauson",
-      "rank": 57,
+      "rank": 56,
       "age": 23.8,
-      "elo": 1754.9,
-      "hardElo": 1719.5,
-      "clayElo": 1669.3,
-      "grassElo": 1607.1,
+      "elo": 1755.4,
+      "hardElo": 1720.1,
+      "clayElo": 1669.6,
+      "grassElo": 1607.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -3044,11 +2991,11 @@
     },
     {
       "name": "Alycia Parks",
-      "rank": 58,
+      "rank": 57,
       "age": 25.8,
-      "elo": 1655.9,
-      "hardElo": 1636.5,
-      "clayElo": 1570.3,
+      "elo": 1656.1,
+      "hardElo": 1637.1,
+      "clayElo": 1570.4,
       "grassElo": 1491.4,
       "recent": {
         "wins": 0,
@@ -3097,12 +3044,12 @@
     },
     {
       "name": "Kamilla Rakhimova",
-      "rank": 59,
+      "rank": 58,
       "age": 25.1,
-      "elo": 1772.5,
-      "hardElo": 1742.8,
-      "clayElo": 1649.1,
-      "grassElo": 1628.6,
+      "elo": 1773.2,
+      "hardElo": 1743.6,
+      "clayElo": 1649.4,
+      "grassElo": 1628.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -3150,12 +3097,12 @@
     },
     {
       "name": "Janice Tjen",
-      "rank": 60,
+      "rank": 59,
       "age": 24.4,
-      "elo": 1752.3,
-      "hardElo": 1726.1,
-      "clayElo": 1607.5,
-      "grassElo": 1592.3,
+      "elo": 1751.2,
+      "hardElo": 1725.0,
+      "clayElo": 1607.0,
+      "grassElo": 1591.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -3203,12 +3150,12 @@
     },
     {
       "name": "Zeynep Sonmez",
-      "rank": 61,
+      "rank": 60,
       "age": 24.5,
-      "elo": 1763.6,
-      "hardElo": 1708.3,
-      "clayElo": 1650.9,
-      "grassElo": 1660.1,
+      "elo": 1764.2,
+      "hardElo": 1708.9,
+      "clayElo": 1651.2,
+      "grassElo": 1660.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -3256,12 +3203,12 @@
     },
     {
       "name": "Yulia Putintseva",
-      "rank": 62,
+      "rank": 61,
       "age": 31.8,
-      "elo": 1811.1,
-      "hardElo": 1774.0,
+      "elo": 1811.2,
+      "hardElo": 1774.2,
       "clayElo": 1746.6,
-      "grassElo": 1637.3,
+      "grassElo": 1637.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -3309,12 +3256,12 @@
     },
     {
       "name": "Lanlana Tararudee",
-      "rank": 63,
+      "rank": 62,
       "age": 22.3,
-      "elo": 1740.5,
-      "hardElo": 1705.0,
-      "clayElo": 1558.7,
-      "grassElo": 1570.3,
+      "elo": 1741.0,
+      "hardElo": 1705.6,
+      "clayElo": 1558.9,
+      "grassElo": 1570.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -3362,12 +3309,12 @@
     },
     {
       "name": "Caty Mcnally",
-      "rank": 64,
+      "rank": 63,
       "age": 24.9,
-      "elo": 1822.4,
-      "hardElo": 1749.5,
-      "clayElo": 1749.3,
-      "grassElo": 1713.2,
+      "elo": 1822.2,
+      "hardElo": 1749.3,
+      "clayElo": 1749.2,
+      "grassElo": 1713.1,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -3415,12 +3362,65 @@
     },
     {
       "name": "Tatjana Maria",
-      "rank": 65,
+      "rank": 64,
       "age": 39.3,
-      "elo": 1713.6,
-      "hardElo": 1633.6,
-      "clayElo": 1601.6,
-      "grassElo": 1713.1,
+      "elo": 1714.3,
+      "hardElo": 1634.0,
+      "clayElo": 1602.0,
+      "grassElo": 1713.5,
+      "recent": {
+        "wins": 0,
+        "losses": 0
+      },
+      "h2h": {},
+      "highLevelMatches": 0,
+      "surfaceRecords": {
+        "hard": {
+          "wins": 0,
+          "losses": 0
+        },
+        "clay": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grass": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "levelRecords": {
+        "250": {
+          "wins": 0,
+          "losses": 0
+        },
+        "500": {
+          "wins": 0,
+          "losses": 0
+        },
+        "1000": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grand_slam": {
+          "wins": 0,
+          "losses": 0
+        },
+        "finals": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "rankMissing": 0,
+      "ageMissing": 0
+    },
+    {
+      "name": "Anhelina Kalinina",
+      "rank": 65,
+      "age": 29.6,
+      "elo": 1741.5,
+      "hardElo": 1670.8,
+      "clayElo": 1750.5,
+      "grassElo": 1600.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -3470,10 +3470,10 @@
       "name": "Claire Liu",
       "rank": 66,
       "age": 26.4,
-      "elo": 1748.5,
-      "hardElo": 1707.7,
-      "clayElo": 1657.6,
-      "grassElo": 1623.6,
+      "elo": 1757.3,
+      "hardElo": 1716.7,
+      "clayElo": 1662.0,
+      "grassElo": 1628.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -3523,8 +3523,8 @@
       "name": "Elena Gabriela Ruse",
       "rank": 67,
       "age": 28.9,
-      "elo": 1812.8,
-      "hardElo": 1740.9,
+      "elo": 1812.7,
+      "hardElo": 1740.8,
       "clayElo": 1717.7,
       "grassElo": 1730.6,
       "recent": {
@@ -3576,10 +3576,10 @@
       "name": "Camila Osorio",
       "rank": 68,
       "age": 24.8,
-      "elo": 1764.5,
+      "elo": 1764.8,
       "hardElo": 1727.0,
-      "clayElo": 1710.2,
-      "grassElo": 1600.4,
+      "clayElo": 1710.3,
+      "grassElo": 1600.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -3629,10 +3629,10 @@
       "name": "Kaitlin Quevedo",
       "rank": 69,
       "age": 20.6,
-      "elo": 1764.4,
-      "hardElo": 1708.3,
-      "clayElo": 1722.8,
-      "grassElo": 1557.0,
+      "elo": 1765.7,
+      "hardElo": 1709.9,
+      "clayElo": 1723.5,
+      "grassElo": 1557.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -3682,10 +3682,10 @@
       "name": "Maria Timofeeva",
       "rank": 70,
       "age": 22.9,
-      "elo": 1770.9,
-      "hardElo": 1711.7,
-      "clayElo": 1725.3,
-      "grassElo": 1584.1,
+      "elo": 1770.5,
+      "hardElo": 1711.2,
+      "clayElo": 1725.1,
+      "grassElo": 1583.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -3788,10 +3788,10 @@
       "name": "Tamara Korpatsch",
       "rank": 72,
       "age": 31.4,
-      "elo": 1669.2,
-      "hardElo": 1588.0,
-      "clayElo": 1679.3,
-      "grassElo": 1437.2,
+      "elo": 1668.4,
+      "hardElo": 1586.8,
+      "clayElo": 1678.9,
+      "grassElo": 1436.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -3841,9 +3841,9 @@
       "name": "Daria Kasatkina",
       "rank": 73,
       "age": 29.4,
-      "elo": 1762.6,
-      "hardElo": 1719.8,
-      "clayElo": 1753.2,
+      "elo": 1762.8,
+      "hardElo": 1720.0,
+      "clayElo": 1753.3,
       "grassElo": 1653.2,
       "recent": {
         "wins": 0,
@@ -3894,10 +3894,10 @@
       "name": "Anna Bondar",
       "rank": 74,
       "age": 29.4,
-      "elo": 1712.7,
-      "hardElo": 1648.5,
-      "clayElo": 1727.4,
-      "grassElo": 1476.4,
+      "elo": 1713.2,
+      "hardElo": 1649.1,
+      "clayElo": 1727.7,
+      "grassElo": 1476.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -3947,10 +3947,10 @@
       "name": "Mayar Sherif",
       "rank": 75,
       "age": 30.4,
-      "elo": 1738.4,
-      "hardElo": 1517.2,
-      "clayElo": 1744.2,
-      "grassElo": 1510.4,
+      "elo": 1738.7,
+      "hardElo": 1517.5,
+      "clayElo": 1744.4,
+      "grassElo": 1510.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -4000,10 +4000,10 @@
       "name": "Bianca Andreescu",
       "rank": 76,
       "age": 26.4,
-      "elo": 1816.8,
-      "hardElo": 1752.8,
-      "clayElo": 1779.9,
-      "grassElo": 1671.5,
+      "elo": 1817.4,
+      "hardElo": 1752.2,
+      "clayElo": 1780.2,
+      "grassElo": 1671.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -4053,10 +4053,10 @@
       "name": "Alina Korneeva",
       "rank": 77,
       "age": 19.3,
-      "elo": 1805.2,
-      "hardElo": 1779.8,
-      "clayElo": 1659.3,
-      "grassElo": 1622.1,
+      "elo": 1805.3,
+      "hardElo": 1780.1,
+      "clayElo": 1659.4,
+      "grassElo": 1622.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -4106,10 +4106,10 @@
       "name": "Oleksandra Oliynykova",
       "rank": 78,
       "age": 25.8,
-      "elo": 1640.1,
-      "hardElo": 1512.4,
-      "clayElo": 1672.7,
-      "grassElo": 1445.5,
+      "elo": 1639.0,
+      "hardElo": 1511.2,
+      "clayElo": 1672.1,
+      "grassElo": 1444.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -4159,10 +4159,10 @@
       "name": "Mananchaya Sawangkaew",
       "rank": 79,
       "age": 24.3,
-      "elo": 1688.1,
-      "hardElo": 1631.5,
-      "clayElo": 1546.9,
-      "grassElo": 1652.4,
+      "elo": 1688.7,
+      "hardElo": 1632.3,
+      "clayElo": 1547.1,
+      "grassElo": 1652.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -4212,10 +4212,10 @@
       "name": "Katie Volynets",
       "rank": 80,
       "age": 24.8,
-      "elo": 1777.3,
-      "hardElo": 1730.1,
-      "clayElo": 1710.9,
-      "grassElo": 1678.6,
+      "elo": 1777.1,
+      "hardElo": 1729.5,
+      "clayElo": 1710.8,
+      "grassElo": 1678.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -4318,9 +4318,9 @@
       "name": "Xiyu Wang",
       "rank": 82,
       "age": 25.5,
-      "elo": 1786.3,
-      "hardElo": 1743.2,
-      "clayElo": 1737.4,
+      "elo": 1786.2,
+      "hardElo": 1743.1,
+      "clayElo": 1737.3,
       "grassElo": 1589.4,
       "recent": {
         "wins": 0,
@@ -4368,13 +4368,13 @@
       "ageMissing": 0
     },
     {
-      "name": "Antonia Ruzic",
+      "name": "Alina Charaeva",
       "rank": 83,
-      "age": 23.7,
-      "elo": 1718.1,
-      "hardElo": 1681.4,
-      "clayElo": 1610.5,
-      "grassElo": 1597.4,
+      "age": 24.4,
+      "elo": 1751.9,
+      "hardElo": 1697.0,
+      "clayElo": 1696.4,
+      "grassElo": 1608.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -4421,13 +4421,13 @@
       "ageMissing": 0
     },
     {
-      "name": "Alina Charaeva",
+      "name": "Antonia Ruzic",
       "rank": 84,
-      "age": 24.4,
-      "elo": 1741.0,
-      "hardElo": 1686.5,
-      "clayElo": 1691.0,
-      "grassElo": 1603.5,
+      "age": 23.7,
+      "elo": 1719.7,
+      "hardElo": 1683.1,
+      "clayElo": 1611.3,
+      "grassElo": 1598.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -4477,10 +4477,10 @@
       "name": "Tereza Valentova",
       "rank": 85,
       "age": 19.6,
-      "elo": 1798.0,
-      "hardElo": 1769.1,
-      "clayElo": 1753.2,
-      "grassElo": 1626.3,
+      "elo": 1796.7,
+      "hardElo": 1768.1,
+      "clayElo": 1752.5,
+      "grassElo": 1625.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -4530,10 +4530,10 @@
       "name": "Harriet Dart",
       "rank": 86,
       "age": 30.2,
-      "elo": 1719.7,
-      "hardElo": 1710.0,
-      "clayElo": 1507.0,
-      "grassElo": 1569.7,
+      "elo": 1709.1,
+      "hardElo": 1699.4,
+      "clayElo": 1501.7,
+      "grassElo": 1564.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -4583,10 +4583,10 @@
       "name": "Polina Kudermetova",
       "rank": 87,
       "age": 23.4,
-      "elo": 1709.8,
-      "hardElo": 1670.8,
-      "clayElo": 1639.6,
-      "grassElo": 1613.9,
+      "elo": 1721.8,
+      "hardElo": 1682.5,
+      "clayElo": 1645.6,
+      "grassElo": 1619.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -4636,10 +4636,10 @@
       "name": "Aliaksandra Sasnovich",
       "rank": 88,
       "age": 32.6,
-      "elo": 1785.3,
-      "hardElo": 1757.0,
-      "clayElo": 1684.5,
-      "grassElo": 1639.5,
+      "elo": 1786.9,
+      "hardElo": 1758.7,
+      "clayElo": 1685.3,
+      "grassElo": 1640.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -4689,10 +4689,10 @@
       "name": "Maya Joint",
       "rank": 89,
       "age": 20.5,
-      "elo": 1765.2,
-      "hardElo": 1732.0,
-      "clayElo": 1664.5,
-      "grassElo": 1627.9,
+      "elo": 1765.9,
+      "hardElo": 1732.9,
+      "clayElo": 1664.8,
+      "grassElo": 1628.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -4795,10 +4795,10 @@
       "name": "Viktorija Golubic",
       "rank": 91,
       "age": 34.0,
-      "elo": 1743.2,
-      "hardElo": 1692.8,
-      "clayElo": 1651.7,
-      "grassElo": 1652.4,
+      "elo": 1742.7,
+      "hardElo": 1692.1,
+      "clayElo": 1651.5,
+      "grassElo": 1652.1,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -4849,8 +4849,8 @@
       "rank": 92,
       "age": 24.4,
       "elo": 1762.0,
-      "hardElo": 1702.7,
-      "clayElo": 1728.1,
+      "hardElo": 1702.8,
+      "clayElo": 1728.2,
       "grassElo": 1566.6,
       "recent": {
         "wins": 0,
@@ -4902,7 +4902,7 @@
       "rank": 93,
       "age": 23.7,
       "elo": 1659.6,
-      "hardElo": 1629.1,
+      "hardElo": 1629.0,
       "clayElo": 1522.1,
       "grassElo": 1562.6,
       "recent": {
@@ -4954,10 +4954,10 @@
       "name": "Taylah Preston",
       "rank": 94,
       "age": 20.9,
-      "elo": 1657.8,
-      "hardElo": 1635.2,
-      "clayElo": 1426.0,
-      "grassElo": 1496.4,
+      "elo": 1656.8,
+      "hardElo": 1634.8,
+      "clayElo": 1425.6,
+      "grassElo": 1496.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -5007,63 +5007,10 @@
       "name": "Shuai Zhang",
       "rank": 95,
       "age": 37.8,
-      "elo": 1709.2,
-      "hardElo": 1678.5,
-      "clayElo": 1593.4,
-      "grassElo": 1617.1,
-      "recent": {
-        "wins": 0,
-        "losses": 0
-      },
-      "h2h": {},
-      "highLevelMatches": 0,
-      "surfaceRecords": {
-        "hard": {
-          "wins": 0,
-          "losses": 0
-        },
-        "clay": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grass": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "levelRecords": {
-        "250": {
-          "wins": 0,
-          "losses": 0
-        },
-        "500": {
-          "wins": 0,
-          "losses": 0
-        },
-        "1000": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grand_slam": {
-          "wins": 0,
-          "losses": 0
-        },
-        "finals": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "rankMissing": 0,
-      "ageMissing": 0
-    },
-    {
-      "name": "Fiona Ferro",
-      "rank": 96,
-      "age": 29.6,
-      "elo": 1672.6,
-      "hardElo": 1607.8,
-      "clayElo": 1654.6,
-      "grassElo": 1483.5,
+      "elo": 1709.7,
+      "hardElo": 1679.2,
+      "clayElo": 1593.6,
+      "grassElo": 1617.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -5111,12 +5058,12 @@
     },
     {
       "name": "Francesca Jones",
-      "rank": 97,
+      "rank": 96,
       "age": 26.0,
-      "elo": 1681.5,
-      "hardElo": 1649.2,
-      "clayElo": 1654.1,
-      "grassElo": 1464.4,
+      "elo": 1660.3,
+      "hardElo": 1612.7,
+      "clayElo": 1643.6,
+      "grassElo": 1453.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -5164,11 +5111,11 @@
     },
     {
       "name": "Anna Blinkova",
-      "rank": 98,
+      "rank": 97,
       "age": 28.1,
       "elo": 1714.8,
-      "hardElo": 1676.9,
-      "clayElo": 1613.7,
+      "hardElo": 1677.0,
+      "clayElo": 1613.8,
       "grassElo": 1606.7,
       "recent": {
         "wins": 0,
@@ -5217,12 +5164,12 @@
     },
     {
       "name": "Anastasia Zakharova",
-      "rank": 99,
+      "rank": 98,
       "age": 24.7,
-      "elo": 1688.1,
-      "hardElo": 1653.7,
-      "clayElo": 1568.2,
-      "grassElo": 1593.0,
+      "elo": 1687.3,
+      "hardElo": 1653.0,
+      "clayElo": 1567.8,
+      "grassElo": 1592.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -5270,12 +5217,12 @@
     },
     {
       "name": "Dayana Yastremska",
-      "rank": 100,
+      "rank": 99,
       "age": 26.4,
-      "elo": 1748.9,
-      "hardElo": 1697.0,
-      "clayElo": 1709.5,
-      "grassElo": 1643.0,
+      "elo": 1749.2,
+      "hardElo": 1697.4,
+      "clayElo": 1709.7,
+      "grassElo": 1643.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -5323,12 +5270,65 @@
     },
     {
       "name": "Jessica Bouzas Maneiro",
-      "rank": 101,
+      "rank": 100,
       "age": 24.0,
-      "elo": 1722.9,
-      "hardElo": 1670.8,
-      "clayElo": 1681.3,
-      "grassElo": 1647.2,
+      "elo": 1723.5,
+      "hardElo": 1672.3,
+      "clayElo": 1681.6,
+      "grassElo": 1647.5,
+      "recent": {
+        "wins": 0,
+        "losses": 0
+      },
+      "h2h": {},
+      "highLevelMatches": 0,
+      "surfaceRecords": {
+        "hard": {
+          "wins": 0,
+          "losses": 0
+        },
+        "clay": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grass": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "levelRecords": {
+        "250": {
+          "wins": 0,
+          "losses": 0
+        },
+        "500": {
+          "wins": 0,
+          "losses": 0
+        },
+        "1000": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grand_slam": {
+          "wins": 0,
+          "losses": 0
+        },
+        "finals": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "rankMissing": 0,
+      "ageMissing": 0
+    },
+    {
+      "name": "Fiona Ferro",
+      "rank": 101,
+      "age": 29.6,
+      "elo": 1682.4,
+      "hardElo": 1621.2,
+      "clayElo": 1659.5,
+      "grassElo": 1488.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -5378,10 +5378,10 @@
       "name": "Leyre Romero Gormaz",
       "rank": 102,
       "age": 24.6,
-      "elo": 1658.2,
-      "hardElo": 1535.3,
-      "clayElo": 1641.9,
-      "grassElo": 1468.4,
+      "elo": 1665.8,
+      "hardElo": 1545.6,
+      "clayElo": 1645.7,
+      "grassElo": 1472.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -5431,10 +5431,10 @@
       "name": "Panna Udvardy",
       "rank": 103,
       "age": 28.0,
-      "elo": 1652.9,
-      "hardElo": 1561.3,
-      "clayElo": 1629.2,
-      "grassElo": 1539.7,
+      "elo": 1652.1,
+      "hardElo": 1559.7,
+      "clayElo": 1628.8,
+      "grassElo": 1539.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -5484,10 +5484,10 @@
       "name": "Solana Sierra",
       "rank": 104,
       "age": 22.4,
-      "elo": 1637.5,
-      "hardElo": 1537.3,
-      "clayElo": 1644.9,
-      "grassElo": 1554.7,
+      "elo": 1639.3,
+      "hardElo": 1538.3,
+      "clayElo": 1645.8,
+      "grassElo": 1555.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -5537,10 +5537,10 @@
       "name": "Kristina Liutova",
       "rank": 105,
       "age": 16.7,
-      "elo": 1814.8,
-      "hardElo": 1778.6,
-      "clayElo": 1683.6,
-      "grassElo": 1582.4,
+      "elo": 1785.2,
+      "hardElo": 1746.7,
+      "clayElo": 1668.9,
+      "grassElo": 1567.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -5590,10 +5590,10 @@
       "name": "Leolia Jeanjean",
       "rank": 106,
       "age": 31.2,
-      "elo": 1696.6,
-      "hardElo": 1649.8,
-      "clayElo": 1647.5,
-      "grassElo": 1590.5,
+      "elo": 1696.3,
+      "hardElo": 1648.5,
+      "clayElo": 1647.3,
+      "grassElo": 1590.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -5802,10 +5802,10 @@
       "name": "Lucrezia Stefanini",
       "rank": 110,
       "age": 28.4,
-      "elo": 1683.7,
-      "hardElo": 1654.1,
-      "clayElo": 1554.2,
-      "grassElo": 1580.1,
+      "elo": 1665.7,
+      "hardElo": 1635.9,
+      "clayElo": 1545.2,
+      "grassElo": 1571.1,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -5908,10 +5908,10 @@
       "name": "Julia Grabher",
       "rank": 112,
       "age": 30.3,
-      "elo": 1652.4,
-      "hardElo": 1532.3,
-      "clayElo": 1634.7,
-      "grassElo": 1410.8,
+      "elo": 1654.5,
+      "hardElo": 1533.6,
+      "clayElo": 1635.7,
+      "grassElo": 1411.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -5961,10 +5961,10 @@
       "name": "Renata Zarazua",
       "rank": 113,
       "age": 29.0,
-      "elo": 1665.3,
-      "hardElo": 1636.9,
-      "clayElo": 1592.9,
-      "grassElo": 1532.3,
+      "elo": 1665.8,
+      "hardElo": 1637.2,
+      "clayElo": 1593.1,
+      "grassElo": 1532.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6014,10 +6014,10 @@
       "name": "Laura Samson",
       "rank": 114,
       "age": 18.7,
-      "elo": 1595.1,
-      "hardElo": 1471.4,
-      "clayElo": 1588.9,
-      "grassElo": 1455.2,
+      "elo": 1603.8,
+      "hardElo": 1485.6,
+      "clayElo": 1593.2,
+      "grassElo": 1459.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6067,10 +6067,10 @@
       "name": "Lisa Pigato",
       "rank": 115,
       "age": 23.4,
-      "elo": 1647.2,
-      "hardElo": 1621.7,
-      "clayElo": 1592.2,
-      "grassElo": 1516.1,
+      "elo": 1654.0,
+      "hardElo": 1626.8,
+      "clayElo": 1595.5,
+      "grassElo": 1519.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6120,10 +6120,10 @@
       "name": "Sloane Stephens",
       "rank": 116,
       "age": 33.6,
-      "elo": 1729.3,
-      "hardElo": 1683.7,
-      "clayElo": 1687.8,
-      "grassElo": 1612.4,
+      "elo": 1728.5,
+      "hardElo": 1682.7,
+      "clayElo": 1687.4,
+      "grassElo": 1612.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6173,10 +6173,10 @@
       "name": "Katarzyna Kawa",
       "rank": 117,
       "age": 33.9,
-      "elo": 1636.1,
-      "hardElo": 1532.4,
-      "clayElo": 1606.4,
-      "grassElo": 1538.3,
+      "elo": 1647.5,
+      "hardElo": 1542.7,
+      "clayElo": 1612.1,
+      "grassElo": 1544.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6226,10 +6226,10 @@
       "name": "Noma Noha Akugue",
       "rank": 118,
       "age": 22.9,
-      "elo": 1610.7,
-      "hardElo": 1588.6,
-      "clayElo": 1561.8,
-      "grassElo": 1439.7,
+      "elo": 1618.4,
+      "hardElo": 1597.5,
+      "clayElo": 1565.7,
+      "grassElo": 1443.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6279,10 +6279,10 @@
       "name": "Moyuka Uchijima",
       "rank": 119,
       "age": 25.2,
-      "elo": 1597.1,
-      "hardElo": 1568.5,
-      "clayElo": 1579.7,
-      "grassElo": 1419.7,
+      "elo": 1601.7,
+      "hardElo": 1574.0,
+      "clayElo": 1582.0,
+      "grassElo": 1422.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6332,10 +6332,10 @@
       "name": "Tatiana Prozorova",
       "rank": 120,
       "age": 23.0,
-      "elo": 1697.0,
-      "hardElo": 1667.0,
-      "clayElo": 1583.7,
-      "grassElo": 1550.0,
+      "elo": 1702.9,
+      "hardElo": 1674.4,
+      "clayElo": 1586.7,
+      "grassElo": 1552.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6385,10 +6385,10 @@
       "name": "Veronika Podrez",
       "rank": 121,
       "age": 19.8,
-      "elo": 1662.7,
-      "hardElo": 1629.8,
-      "clayElo": 1539.2,
-      "grassElo": 1474.2,
+      "elo": 1656.5,
+      "hardElo": 1623.3,
+      "clayElo": 1536.1,
+      "grassElo": 1471.1,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6438,10 +6438,10 @@
       "name": "Oksana Selekhmeteva",
       "rank": 122,
       "age": 23.8,
-      "elo": 1622.0,
-      "hardElo": 1599.0,
-      "clayElo": 1589.4,
-      "grassElo": 1508.4,
+      "elo": 1623.0,
+      "hardElo": 1600.7,
+      "clayElo": 1589.9,
+      "grassElo": 1508.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6491,10 +6491,10 @@
       "name": "Mia Pohankova",
       "rank": 123,
       "age": 18.0,
-      "elo": 1773.4,
-      "hardElo": 1755.2,
-      "clayElo": 1559.7,
-      "grassElo": 1565.9,
+      "elo": 1771.1,
+      "hardElo": 1752.9,
+      "clayElo": 1558.6,
+      "grassElo": 1564.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6544,10 +6544,10 @@
       "name": "Clara Burel",
       "rank": 124,
       "age": 25.6,
-      "elo": 1749.1,
-      "hardElo": 1720.0,
-      "clayElo": 1715.1,
-      "grassElo": 1546.2,
+      "elo": 1749.7,
+      "hardElo": 1720.6,
+      "clayElo": 1715.4,
+      "grassElo": 1546.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6597,10 +6597,10 @@
       "name": "Kayla Day",
       "rank": 125,
       "age": 27.0,
-      "elo": 1619.7,
-      "hardElo": 1583.9,
-      "clayElo": 1558.2,
-      "grassElo": 1500.3,
+      "elo": 1627.2,
+      "hardElo": 1592.2,
+      "clayElo": 1562.0,
+      "grassElo": 1504.1,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6650,10 +6650,10 @@
       "name": "Alexandra Shubladze",
       "rank": 126,
       "age": 21.1,
-      "elo": 1722.3,
-      "hardElo": 1699.7,
-      "clayElo": 1469.4,
-      "grassElo": 1498.1,
+      "elo": 1720.6,
+      "hardElo": 1702.7,
+      "clayElo": 1468.6,
+      "grassElo": 1497.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6703,10 +6703,10 @@
       "name": "Elvina Kalieva",
       "rank": 127,
       "age": 23.2,
-      "elo": 1571.2,
-      "hardElo": 1548.6,
-      "clayElo": 1490.2,
-      "grassElo": 1448.0,
+      "elo": 1547.9,
+      "hardElo": 1522.9,
+      "clayElo": 1478.6,
+      "grassElo": 1436.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6756,10 +6756,10 @@
       "name": "Mary Stoiana",
       "rank": 128,
       "age": 23.4,
-      "elo": 1724.2,
-      "hardElo": 1666.7,
-      "clayElo": 1569.3,
-      "grassElo": 1626.6,
+      "elo": 1702.3,
+      "hardElo": 1642.5,
+      "clayElo": 1558.3,
+      "grassElo": 1615.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6809,10 +6809,10 @@
       "name": "Elizara Yaneva",
       "rank": 129,
       "age": 19.6,
-      "elo": 1687.7,
-      "hardElo": 1668.2,
-      "clayElo": 1616.8,
-      "grassElo": 1527.6,
+      "elo": 1696.0,
+      "hardElo": 1681.6,
+      "clayElo": 1620.9,
+      "grassElo": 1531.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6862,10 +6862,10 @@
       "name": "Julia Riera",
       "rank": 130,
       "age": 24.5,
-      "elo": 1622.2,
-      "hardElo": 1523.7,
-      "clayElo": 1614.0,
-      "grassElo": 1479.4,
+      "elo": 1631.6,
+      "hardElo": 1536.4,
+      "clayElo": 1618.7,
+      "grassElo": 1484.1,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -6915,63 +6915,10 @@
       "name": "Lucia Bronzetti",
       "rank": 131,
       "age": 27.9,
-      "elo": 1587.0,
-      "hardElo": 1517.5,
-      "clayElo": 1574.3,
-      "grassElo": 1486.0,
-      "recent": {
-        "wins": 0,
-        "losses": 0
-      },
-      "h2h": {},
-      "highLevelMatches": 0,
-      "surfaceRecords": {
-        "hard": {
-          "wins": 0,
-          "losses": 0
-        },
-        "clay": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grass": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "levelRecords": {
-        "250": {
-          "wins": 0,
-          "losses": 0
-        },
-        "500": {
-          "wins": 0,
-          "losses": 0
-        },
-        "1000": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grand_slam": {
-          "wins": 0,
-          "losses": 0
-        },
-        "finals": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "rankMissing": 0,
-      "ageMissing": 0
-    },
-    {
-      "name": "Elsa Jacquemot",
-      "rank": 132,
-      "age": 23.5,
-      "elo": 1570.9,
-      "hardElo": 1551.9,
-      "clayElo": 1514.0,
-      "grassElo": 1493.0,
+      "elo": 1591.9,
+      "hardElo": 1524.2,
+      "clayElo": 1576.8,
+      "grassElo": 1488.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7019,12 +6966,12 @@
     },
     {
       "name": "Marina Bassols Ribera",
-      "rank": 133,
+      "rank": 132,
       "age": 26.9,
-      "elo": 1608.2,
-      "hardElo": 1545.9,
-      "clayElo": 1579.6,
-      "grassElo": 1528.0,
+      "elo": 1611.9,
+      "hardElo": 1546.1,
+      "clayElo": 1581.4,
+      "grassElo": 1529.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7072,12 +7019,12 @@
     },
     {
       "name": "Rebeka Masarova",
-      "rank": 134,
+      "rank": 133,
       "age": 27.2,
-      "elo": 1681.2,
-      "hardElo": 1609.3,
-      "clayElo": 1662.6,
-      "grassElo": 1631.6,
+      "elo": 1692.4,
+      "hardElo": 1626.6,
+      "clayElo": 1668.2,
+      "grassElo": 1637.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7125,12 +7072,12 @@
     },
     {
       "name": "Guiomar Maristany Zuleta De Reales",
-      "rank": 135,
+      "rank": 134,
       "age": 27.7,
-      "elo": 1663.2,
-      "hardElo": 1546.2,
-      "clayElo": 1645.7,
-      "grassElo": 1467.9,
+      "elo": 1665.5,
+      "hardElo": 1543.8,
+      "clayElo": 1646.8,
+      "grassElo": 1469.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7178,12 +7125,12 @@
     },
     {
       "name": "Robin Montgomery",
-      "rank": 136,
+      "rank": 135,
       "age": 22.1,
-      "elo": 1739.3,
-      "hardElo": 1669.8,
-      "clayElo": 1605.8,
-      "grassElo": 1724.0,
+      "elo": 1717.7,
+      "hardElo": 1640.8,
+      "clayElo": 1595.1,
+      "grassElo": 1713.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7231,12 +7178,12 @@
     },
     {
       "name": "Dominika Salkova",
-      "rank": 137,
+      "rank": 136,
       "age": 22.2,
-      "elo": 1612.9,
-      "hardElo": 1600.8,
-      "clayElo": 1545.3,
-      "grassElo": 1436.0,
+      "elo": 1613.3,
+      "hardElo": 1606.3,
+      "clayElo": 1545.5,
+      "grassElo": 1436.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7284,12 +7231,12 @@
     },
     {
       "name": "Joanna Garland",
-      "rank": 138,
+      "rank": 137,
       "age": 25.3,
-      "elo": 1752.5,
-      "hardElo": 1740.8,
-      "clayElo": 1562.5,
-      "grassElo": 1577.2,
+      "elo": 1746.6,
+      "hardElo": 1739.2,
+      "clayElo": 1559.6,
+      "grassElo": 1574.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7337,12 +7284,12 @@
     },
     {
       "name": "Andrea Lazaro Garcia",
-      "rank": 139,
+      "rank": 138,
       "age": 32.0,
-      "elo": 1614.1,
-      "hardElo": 1555.8,
-      "clayElo": 1590.1,
-      "grassElo": 1455.0,
+      "elo": 1606.1,
+      "hardElo": 1534.2,
+      "clayElo": 1586.1,
+      "grassElo": 1451.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7390,12 +7337,12 @@
     },
     {
       "name": "Katie Swan",
-      "rank": 140,
+      "rank": 139,
       "age": 27.6,
-      "elo": 1693.1,
-      "hardElo": 1666.4,
-      "clayElo": 1482.2,
-      "grassElo": 1577.0,
+      "elo": 1693.7,
+      "hardElo": 1666.5,
+      "clayElo": 1482.5,
+      "grassElo": 1577.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7443,12 +7390,12 @@
     },
     {
       "name": "Teodora Kostovic",
-      "rank": 141,
+      "rank": 140,
       "age": 19.4,
-      "elo": 1637.2,
-      "hardElo": 1595.4,
-      "clayElo": 1602.4,
-      "grassElo": 1576.0,
+      "elo": 1645.8,
+      "hardElo": 1602.5,
+      "clayElo": 1606.8,
+      "grassElo": 1580.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7496,12 +7443,12 @@
     },
     {
       "name": "Simona Waltert",
-      "rank": 142,
+      "rank": 141,
       "age": 25.9,
-      "elo": 1607.6,
-      "hardElo": 1547.8,
-      "clayElo": 1625.9,
-      "grassElo": 1419.9,
+      "elo": 1606.4,
+      "hardElo": 1546.4,
+      "clayElo": 1625.2,
+      "grassElo": 1419.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7549,12 +7496,12 @@
     },
     {
       "name": "Jeline Vandromme",
-      "rank": 143,
+      "rank": 142,
       "age": 18.9,
-      "elo": 1625.6,
-      "hardElo": 1603.3,
-      "clayElo": 1574.4,
-      "grassElo": 1509.2,
+      "elo": 1621.9,
+      "hardElo": 1605.3,
+      "clayElo": 1572.5,
+      "grassElo": 1507.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7602,12 +7549,12 @@
     },
     {
       "name": "Alice Tubello",
-      "rank": 144,
+      "rank": 143,
       "age": 25.8,
-      "elo": 1655.9,
-      "hardElo": 1426.0,
-      "clayElo": 1656.6,
-      "grassElo": 1461.0,
+      "elo": 1664.8,
+      "hardElo": 1434.8,
+      "clayElo": 1661.0,
+      "grassElo": 1465.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7655,12 +7602,12 @@
     },
     {
       "name": "Carol Young Suh Lee",
-      "rank": 145,
+      "rank": 144,
       "age": 24.9,
-      "elo": 1631.4,
-      "hardElo": 1610.7,
-      "clayElo": 1542.6,
-      "grassElo": 1491.8,
+      "elo": 1630.6,
+      "hardElo": 1610.5,
+      "clayElo": 1542.2,
+      "grassElo": 1491.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7708,12 +7655,12 @@
     },
     {
       "name": "Darja Semenistaja",
-      "rank": 146,
+      "rank": 145,
       "age": 24.2,
-      "elo": 1531.6,
-      "hardElo": 1498.4,
-      "clayElo": 1512.8,
-      "grassElo": 1477.2,
+      "elo": 1524.5,
+      "hardElo": 1483.8,
+      "clayElo": 1509.2,
+      "grassElo": 1473.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7761,12 +7708,12 @@
     },
     {
       "name": "Han Shi",
-      "rank": 147,
+      "rank": 146,
       "age": 21.4,
-      "elo": 1686.2,
-      "hardElo": 1671.2,
-      "clayElo": 1432.4,
-      "grassElo": 1509.1,
+      "elo": 1685.7,
+      "hardElo": 1670.3,
+      "clayElo": 1432.1,
+      "grassElo": 1508.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7814,12 +7761,12 @@
     },
     {
       "name": "Emerson Jones",
-      "rank": 148,
+      "rank": 147,
       "age": 18.3,
-      "elo": 1632.1,
-      "hardElo": 1612.9,
-      "clayElo": 1430.1,
-      "grassElo": 1499.3,
+      "elo": 1637.6,
+      "hardElo": 1619.9,
+      "clayElo": 1432.9,
+      "grassElo": 1502.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7867,12 +7814,12 @@
     },
     {
       "name": "Veronika Erjavec",
-      "rank": 149,
+      "rank": 148,
       "age": 26.8,
-      "elo": 1585.1,
-      "hardElo": 1474.3,
-      "clayElo": 1582.0,
-      "grassElo": 1493.7,
+      "elo": 1586.6,
+      "hardElo": 1475.0,
+      "clayElo": 1582.7,
+      "grassElo": 1494.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -7920,12 +7867,65 @@
     },
     {
       "name": "Tamara Zidansek",
-      "rank": 150,
+      "rank": 149,
       "age": 28.9,
-      "elo": 1627.6,
-      "hardElo": 1567.5,
-      "clayElo": 1605.6,
-      "grassElo": 1459.0,
+      "elo": 1604.1,
+      "hardElo": 1534.9,
+      "clayElo": 1593.9,
+      "grassElo": 1447.2,
+      "recent": {
+        "wins": 0,
+        "losses": 0
+      },
+      "h2h": {},
+      "highLevelMatches": 0,
+      "surfaceRecords": {
+        "hard": {
+          "wins": 0,
+          "losses": 0
+        },
+        "clay": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grass": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "levelRecords": {
+        "250": {
+          "wins": 0,
+          "losses": 0
+        },
+        "500": {
+          "wins": 0,
+          "losses": 0
+        },
+        "1000": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grand_slam": {
+          "wins": 0,
+          "losses": 0
+        },
+        "finals": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "rankMissing": 0,
+      "ageMissing": 0
+    },
+    {
+      "name": "Elsa Jacquemot",
+      "rank": 150,
+      "age": 23.5,
+      "elo": 1572.4,
+      "hardElo": 1554.0,
+      "clayElo": 1514.8,
+      "grassElo": 1493.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8028,10 +8028,10 @@
       "name": "Himeno Sakatsume",
       "rank": 152,
       "age": 25.2,
-      "elo": 1623.6,
-      "hardElo": 1594.8,
-      "clayElo": 1502.8,
-      "grassElo": 1466.5,
+      "elo": 1594.4,
+      "hardElo": 1573.3,
+      "clayElo": 1488.1,
+      "grassElo": 1451.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8081,10 +8081,10 @@
       "name": "Jil Teichmann",
       "rank": 153,
       "age": 29.3,
-      "elo": 1678.8,
-      "hardElo": 1629.6,
-      "clayElo": 1649.1,
-      "grassElo": 1477.4,
+      "elo": 1677.4,
+      "hardElo": 1627.8,
+      "clayElo": 1648.4,
+      "grassElo": 1476.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8134,10 +8134,10 @@
       "name": "Rebecca Sramkova",
       "rank": 154,
       "age": 30.0,
-      "elo": 1657.9,
-      "hardElo": 1629.2,
-      "clayElo": 1590.3,
-      "grassElo": 1547.8,
+      "elo": 1668.5,
+      "hardElo": 1642.7,
+      "clayElo": 1595.6,
+      "grassElo": 1553.1,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8187,10 +8187,10 @@
       "name": "Maddison Inglis",
       "rank": 155,
       "age": 28.8,
-      "elo": 1583.4,
-      "hardElo": 1556.7,
-      "clayElo": 1433.8,
-      "grassElo": 1468.3,
+      "elo": 1591.4,
+      "hardElo": 1565.3,
+      "clayElo": 1437.8,
+      "grassElo": 1472.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8240,10 +8240,10 @@
       "name": "Elina Avanesyan",
       "rank": 156,
       "age": 24.0,
-      "elo": 1659.1,
-      "hardElo": 1589.9,
-      "clayElo": 1654.6,
-      "grassElo": 1570.4,
+      "elo": 1676.4,
+      "hardElo": 1611.7,
+      "clayElo": 1663.3,
+      "grassElo": 1579.1,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8293,63 +8293,10 @@
       "name": "Suzan Lamens",
       "rank": 157,
       "age": 27.3,
-      "elo": 1672.1,
-      "hardElo": 1643.0,
-      "clayElo": 1583.1,
-      "grassElo": 1533.0,
-      "recent": {
-        "wins": 0,
-        "losses": 0
-      },
-      "h2h": {},
-      "highLevelMatches": 0,
-      "surfaceRecords": {
-        "hard": {
-          "wins": 0,
-          "losses": 0
-        },
-        "clay": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grass": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "levelRecords": {
-        "250": {
-          "wins": 0,
-          "losses": 0
-        },
-        "500": {
-          "wins": 0,
-          "losses": 0
-        },
-        "1000": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grand_slam": {
-          "wins": 0,
-          "losses": 0
-        },
-        "finals": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "rankMissing": 0,
-      "ageMissing": 0
-    },
-    {
-      "name": "Anna Siskova",
-      "rank": 158,
-      "age": 25.3,
-      "elo": 1605.2,
-      "hardElo": 1583.8,
-      "clayElo": 1546.3,
-      "grassElo": 1391.5,
+      "elo": 1675.1,
+      "hardElo": 1645.7,
+      "clayElo": 1584.6,
+      "grassElo": 1534.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8397,12 +8344,12 @@
     },
     {
       "name": "Ayla Aksu",
-      "rank": 159,
+      "rank": 158,
       "age": 30.2,
-      "elo": 1574.1,
-      "hardElo": 1563.0,
-      "clayElo": 1452.9,
-      "grassElo": 1462.1,
+      "elo": 1577.1,
+      "hardElo": 1566.4,
+      "clayElo": 1454.4,
+      "grassElo": 1463.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8450,12 +8397,12 @@
     },
     {
       "name": "Dalma Galfi",
-      "rank": 160,
+      "rank": 159,
       "age": 28.2,
-      "elo": 1607.3,
-      "hardElo": 1541.7,
-      "clayElo": 1607.5,
-      "grassElo": 1538.2,
+      "elo": 1612.6,
+      "hardElo": 1547.6,
+      "clayElo": 1610.1,
+      "grassElo": 1540.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8503,12 +8450,12 @@
     },
     {
       "name": "Mai Hontama",
-      "rank": 161,
+      "rank": 160,
       "age": 27.2,
-      "elo": 1571.4,
-      "hardElo": 1530.3,
-      "clayElo": 1491.1,
-      "grassElo": 1452.0,
+      "elo": 1573.8,
+      "hardElo": 1534.1,
+      "clayElo": 1492.3,
+      "grassElo": 1453.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8556,12 +8503,12 @@
     },
     {
       "name": "Martyna Kubka",
-      "rank": 162,
+      "rank": 161,
       "age": 25.5,
-      "elo": 1610.1,
-      "hardElo": 1584.8,
-      "clayElo": 1485.7,
-      "grassElo": 1567.4,
+      "elo": 1603.6,
+      "hardElo": 1579.0,
+      "clayElo": 1482.5,
+      "grassElo": 1564.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8609,12 +8556,118 @@
     },
     {
       "name": "Tyra Caterina Grant",
-      "rank": 163,
+      "rank": 162,
       "age": 18.6,
-      "elo": 1555.3,
-      "hardElo": 1441.8,
-      "clayElo": 1569.1,
-      "grassElo": 1565.5,
+      "elo": 1565.1,
+      "hardElo": 1439.9,
+      "clayElo": 1573.9,
+      "grassElo": 1570.4,
+      "recent": {
+        "wins": 0,
+        "losses": 0
+      },
+      "h2h": {},
+      "highLevelMatches": 0,
+      "surfaceRecords": {
+        "hard": {
+          "wins": 0,
+          "losses": 0
+        },
+        "clay": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grass": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "levelRecords": {
+        "250": {
+          "wins": 0,
+          "losses": 0
+        },
+        "500": {
+          "wins": 0,
+          "losses": 0
+        },
+        "1000": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grand_slam": {
+          "wins": 0,
+          "losses": 0
+        },
+        "finals": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "rankMissing": 0,
+      "ageMissing": 0
+    },
+    {
+      "name": "Anna Siskova",
+      "rank": 163,
+      "age": 25.3,
+      "elo": 1605.6,
+      "hardElo": 1584.6,
+      "clayElo": 1546.5,
+      "grassElo": 1391.7,
+      "recent": {
+        "wins": 0,
+        "losses": 0
+      },
+      "h2h": {},
+      "highLevelMatches": 0,
+      "surfaceRecords": {
+        "hard": {
+          "wins": 0,
+          "losses": 0
+        },
+        "clay": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grass": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "levelRecords": {
+        "250": {
+          "wins": 0,
+          "losses": 0
+        },
+        "500": {
+          "wins": 0,
+          "losses": 0
+        },
+        "1000": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grand_slam": {
+          "wins": 0,
+          "losses": 0
+        },
+        "finals": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "rankMissing": 0,
+      "ageMissing": 0
+    },
+    {
+      "name": "Nuria Brancaccio",
+      "rank": 164,
+      "age": 26.4,
+      "elo": 1600.0,
+      "hardElo": 1374.0,
+      "clayElo": 1589.0,
+      "grassElo": 1405.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8662,12 +8715,12 @@
     },
     {
       "name": "Gabriela Andrea Knutson",
-      "rank": 164,
+      "rank": 165,
       "age": 29.5,
-      "elo": 1649.5,
-      "hardElo": 1619.6,
-      "clayElo": 1439.2,
-      "grassElo": 1553.0,
+      "elo": 1621.7,
+      "hardElo": 1591.5,
+      "clayElo": 1425.3,
+      "grassElo": 1539.1,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8715,12 +8768,12 @@
     },
     {
       "name": "Aliona Falei",
-      "rank": 165,
+      "rank": 166,
       "age": 22.6,
-      "elo": 1642.6,
-      "hardElo": 1616.3,
-      "clayElo": 1474.9,
-      "grassElo": 1497.1,
+      "elo": 1649.7,
+      "hardElo": 1624.6,
+      "clayElo": 1478.5,
+      "grassElo": 1500.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8768,12 +8821,12 @@
     },
     {
       "name": "Susan Bandecchi",
-      "rank": 166,
+      "rank": 167,
       "age": 28.3,
-      "elo": 1565.3,
-      "hardElo": 1509.0,
-      "clayElo": 1531.2,
-      "grassElo": 1447.4,
+      "elo": 1558.1,
+      "hardElo": 1500.6,
+      "clayElo": 1527.6,
+      "grassElo": 1443.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8821,12 +8874,12 @@
     },
     {
       "name": "Yue Yuan",
-      "rank": 167,
+      "rank": 168,
       "age": 28.0,
-      "elo": 1593.2,
-      "hardElo": 1567.2,
-      "clayElo": 1529.2,
-      "grassElo": 1461.6,
+      "elo": 1581.9,
+      "hardElo": 1557.4,
+      "clayElo": 1523.5,
+      "grassElo": 1456.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8874,65 +8927,12 @@
     },
     {
       "name": "Anastasiya Soboleva",
-      "rank": 168,
-      "age": 22.5,
-      "elo": 1553.2,
-      "hardElo": 1395.4,
-      "clayElo": 1573.7,
-      "grassElo": 1412.8,
-      "recent": {
-        "wins": 0,
-        "losses": 0
-      },
-      "h2h": {},
-      "highLevelMatches": 0,
-      "surfaceRecords": {
-        "hard": {
-          "wins": 0,
-          "losses": 0
-        },
-        "clay": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grass": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "levelRecords": {
-        "250": {
-          "wins": 0,
-          "losses": 0
-        },
-        "500": {
-          "wins": 0,
-          "losses": 0
-        },
-        "1000": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grand_slam": {
-          "wins": 0,
-          "losses": 0
-        },
-        "finals": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "rankMissing": 0,
-      "ageMissing": 0
-    },
-    {
-      "name": "Akasha Urhobo",
       "rank": 169,
-      "age": 19.7,
-      "elo": 1539.8,
-      "hardElo": 1469.1,
-      "clayElo": 1530.3,
-      "grassElo": 1435.4,
+      "age": 22.5,
+      "elo": 1564.8,
+      "hardElo": 1404.7,
+      "clayElo": 1579.4,
+      "grassElo": 1418.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -8982,10 +8982,10 @@
       "name": "Sofia Costoulas",
       "rank": 170,
       "age": 21.6,
-      "elo": 1460.7,
-      "hardElo": 1452.8,
+      "elo": 1460.8,
+      "hardElo": 1458.6,
       "clayElo": 1439.7,
-      "grassElo": 1360.5,
+      "grassElo": 1360.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9035,10 +9035,10 @@
       "name": "Emiliana Arango",
       "rank": 171,
       "age": 25.9,
-      "elo": 1547.2,
-      "hardElo": 1516.8,
-      "clayElo": 1495.8,
-      "grassElo": 1440.6,
+      "elo": 1547.0,
+      "hardElo": 1516.1,
+      "clayElo": 1495.7,
+      "grassElo": 1440.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9088,10 +9088,10 @@
       "name": "Nadia Podoroska",
       "rank": 172,
       "age": 29.7,
-      "elo": 1634.1,
+      "elo": 1634.8,
       "hardElo": 1627.9,
-      "clayElo": 1564.5,
-      "grassElo": 1479.2,
+      "clayElo": 1564.9,
+      "grassElo": 1479.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9141,10 +9141,10 @@
       "name": "Linda Fruhvirtova",
       "rank": 173,
       "age": 21.5,
-      "elo": 1516.3,
-      "hardElo": 1494.3,
-      "clayElo": 1467.3,
-      "grassElo": 1454.8,
+      "elo": 1512.2,
+      "hardElo": 1492.6,
+      "clayElo": 1465.3,
+      "grassElo": 1452.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9195,7 +9195,7 @@
       "rank": 174,
       "age": 24.7,
       "elo": 1689.0,
-      "hardElo": 1650.5,
+      "hardElo": 1650.4,
       "clayElo": 1631.0,
       "grassElo": 1549.9,
       "recent": {
@@ -9247,10 +9247,10 @@
       "name": "Madison Brengle",
       "rank": 175,
       "age": 36.5,
-      "elo": 1557.0,
-      "hardElo": 1525.4,
-      "clayElo": 1548.4,
-      "grassElo": 1489.1,
+      "elo": 1555.3,
+      "hardElo": 1523.6,
+      "clayElo": 1547.5,
+      "grassElo": 1488.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9300,10 +9300,10 @@
       "name": "Polina Iatcenko",
       "rank": 176,
       "age": 22.8,
-      "elo": 1610.8,
-      "hardElo": 1563.8,
-      "clayElo": 1395.7,
-      "grassElo": 1619.9,
+      "elo": 1582.9,
+      "hardElo": 1538.7,
+      "clayElo": 1381.7,
+      "grassElo": 1606.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9353,10 +9353,10 @@
       "name": "Vendula Valdmannova",
       "rank": 177,
       "age": 18.8,
-      "elo": 1627.2,
-      "hardElo": 1605.2,
-      "clayElo": 1381.3,
-      "grassElo": 1516.9,
+      "elo": 1620.2,
+      "hardElo": 1600.0,
+      "clayElo": 1377.8,
+      "grassElo": 1513.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9406,10 +9406,10 @@
       "name": "Storm Hunter",
       "rank": 178,
       "age": 32.2,
-      "elo": 1698.5,
-      "hardElo": 1676.3,
-      "clayElo": 1556.3,
-      "grassElo": 1582.5,
+      "elo": 1674.5,
+      "hardElo": 1651.6,
+      "clayElo": 1544.3,
+      "grassElo": 1570.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9459,10 +9459,10 @@
       "name": "Irene Burillo Escorihuela",
       "rank": 179,
       "age": 29.3,
-      "elo": 1527.0,
-      "hardElo": 1377.7,
-      "clayElo": 1515.2,
-      "grassElo": 1406.0,
+      "elo": 1528.0,
+      "hardElo": 1378.2,
+      "clayElo": 1515.7,
+      "grassElo": 1406.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9512,10 +9512,10 @@
       "name": "Mia Ristic",
       "rank": 180,
       "age": 20.5,
-      "elo": 1527.1,
-      "hardElo": 1402.0,
-      "clayElo": 1534.6,
-      "grassElo": 1438.5,
+      "elo": 1523.1,
+      "hardElo": 1370.0,
+      "clayElo": 1532.6,
+      "grassElo": 1436.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9565,10 +9565,63 @@
       "name": "Reese Brantmeier",
       "rank": 181,
       "age": 22.0,
-      "elo": 1712.4,
-      "hardElo": 1682.9,
-      "clayElo": 1423.3,
-      "grassElo": 1538.1,
+      "elo": 1714.7,
+      "hardElo": 1685.5,
+      "clayElo": 1424.5,
+      "grassElo": 1539.3,
+      "recent": {
+        "wins": 0,
+        "losses": 0
+      },
+      "h2h": {},
+      "highLevelMatches": 0,
+      "surfaceRecords": {
+        "hard": {
+          "wins": 0,
+          "losses": 0
+        },
+        "clay": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grass": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "levelRecords": {
+        "250": {
+          "wins": 0,
+          "losses": 0
+        },
+        "500": {
+          "wins": 0,
+          "losses": 0
+        },
+        "1000": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grand_slam": {
+          "wins": 0,
+          "losses": 0
+        },
+        "finals": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "rankMissing": 0,
+      "ageMissing": 0
+    },
+    {
+      "name": "Akasha Urhobo",
+      "rank": 182,
+      "age": 19.7,
+      "elo": 1550.1,
+      "hardElo": 1477.2,
+      "clayElo": 1535.5,
+      "grassElo": 1440.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9616,12 +9669,12 @@
     },
     {
       "name": "Darya Astakhova",
-      "rank": 182,
+      "rank": 183,
       "age": 24.8,
-      "elo": 1550.3,
-      "hardElo": 1522.8,
-      "clayElo": 1503.5,
-      "grassElo": 1418.0,
+      "elo": 1558.2,
+      "hardElo": 1534.8,
+      "clayElo": 1507.4,
+      "grassElo": 1421.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9669,12 +9722,12 @@
     },
     {
       "name": "Sara Sorribes Tormo",
-      "rank": 183,
+      "rank": 184,
       "age": 30.0,
-      "elo": 1628.6,
-      "hardElo": 1567.3,
-      "clayElo": 1623.3,
-      "grassElo": 1526.4,
+      "elo": 1629.5,
+      "hardElo": 1568.6,
+      "clayElo": 1623.8,
+      "grassElo": 1526.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9722,12 +9775,12 @@
     },
     {
       "name": "Elena Pridankina",
-      "rank": 184,
+      "rank": 185,
       "age": 21.2,
-      "elo": 1604.1,
-      "hardElo": 1562.3,
-      "clayElo": 1576.3,
-      "grassElo": 1463.9,
+      "elo": 1592.3,
+      "hardElo": 1546.6,
+      "clayElo": 1570.5,
+      "grassElo": 1458.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9775,65 +9828,12 @@
     },
     {
       "name": "Greet Minnen",
-      "rank": 185,
-      "age": 29.2,
-      "elo": 1697.6,
-      "hardElo": 1649.9,
-      "clayElo": 1595.7,
-      "grassElo": 1653.9,
-      "recent": {
-        "wins": 0,
-        "losses": 0
-      },
-      "h2h": {},
-      "highLevelMatches": 0,
-      "surfaceRecords": {
-        "hard": {
-          "wins": 0,
-          "losses": 0
-        },
-        "clay": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grass": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "levelRecords": {
-        "250": {
-          "wins": 0,
-          "losses": 0
-        },
-        "500": {
-          "wins": 0,
-          "losses": 0
-        },
-        "1000": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grand_slam": {
-          "wins": 0,
-          "losses": 0
-        },
-        "finals": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "rankMissing": 0,
-      "ageMissing": 0
-    },
-    {
-      "name": "Nuria Brancaccio",
       "rank": 186,
-      "age": 26.4,
-      "elo": 1559.6,
-      "hardElo": 1350.5,
-      "clayElo": 1551.6,
-      "grassElo": 1385.0,
+      "age": 29.2,
+      "elo": 1706.2,
+      "hardElo": 1657.7,
+      "clayElo": 1600.0,
+      "grassElo": 1658.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9883,10 +9883,10 @@
       "name": "Caroline Dolehide",
       "rank": 187,
       "age": 28.1,
-      "elo": 1689.1,
-      "hardElo": 1663.4,
-      "clayElo": 1621.4,
-      "grassElo": 1486.5,
+      "elo": 1698.8,
+      "hardElo": 1674.0,
+      "clayElo": 1626.3,
+      "grassElo": 1491.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9936,10 +9936,10 @@
       "name": "Jazmin Ortenzi",
       "rank": 188,
       "age": 24.9,
-      "elo": 1506.9,
-      "hardElo": 1389.4,
-      "clayElo": 1491.8,
-      "grassElo": 1373.6,
+      "elo": 1515.8,
+      "hardElo": 1398.5,
+      "clayElo": 1496.3,
+      "grassElo": 1378.1,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -9989,10 +9989,10 @@
       "name": "Ipek Oz",
       "rank": 189,
       "age": 27.3,
-      "elo": 1555.3,
-      "hardElo": 1446.1,
-      "clayElo": 1554.2,
-      "grassElo": 1421.7,
+      "elo": 1557.4,
+      "hardElo": 1447.1,
+      "clayElo": 1555.2,
+      "grassElo": 1422.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10042,10 +10042,10 @@
       "name": "Ekaterine Gorgodze",
       "rank": 190,
       "age": 34.9,
-      "elo": 1559.3,
-      "hardElo": 1496.9,
-      "clayElo": 1529.8,
-      "grassElo": 1469.2,
+      "elo": 1551.9,
+      "hardElo": 1488.5,
+      "clayElo": 1526.1,
+      "grassElo": 1465.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10095,10 +10095,10 @@
       "name": "Sofia Kenin",
       "rank": 191,
       "age": 27.9,
-      "elo": 1642.8,
-      "hardElo": 1593.2,
-      "clayElo": 1631.3,
-      "grassElo": 1548.4,
+      "elo": 1643.6,
+      "hardElo": 1594.2,
+      "clayElo": 1631.7,
+      "grassElo": 1548.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10148,10 +10148,10 @@
       "name": "Elizabeth Mandlik",
       "rank": 192,
       "age": 25.4,
-      "elo": 1567.0,
-      "hardElo": 1500.6,
-      "clayElo": 1545.0,
-      "grassElo": 1522.5,
+      "elo": 1581.9,
+      "hardElo": 1519.5,
+      "clayElo": 1552.4,
+      "grassElo": 1530.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10254,10 +10254,10 @@
       "name": "Ane Mintegi Del Olmo",
       "rank": 194,
       "age": 23.0,
-      "elo": 1617.7,
-      "hardElo": 1491.8,
-      "clayElo": 1600.0,
-      "grassElo": 1483.8,
+      "elo": 1620.5,
+      "hardElo": 1493.2,
+      "clayElo": 1601.4,
+      "grassElo": 1485.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10307,10 +10307,10 @@
       "name": "Francesca Curmi",
       "rank": 195,
       "age": 24.3,
-      "elo": 1563.1,
-      "hardElo": 1464.1,
-      "clayElo": 1553.2,
-      "grassElo": 1456.6,
+      "elo": 1564.0,
+      "hardElo": 1464.2,
+      "clayElo": 1553.6,
+      "grassElo": 1457.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10360,10 +10360,10 @@
       "name": "Barbora Palicova",
       "rank": 196,
       "age": 22.7,
-      "elo": 1512.5,
-      "hardElo": 1422.3,
-      "clayElo": 1508.6,
-      "grassElo": 1435.0,
+      "elo": 1514.1,
+      "hardElo": 1423.8,
+      "clayElo": 1509.4,
+      "grassElo": 1435.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10413,10 +10413,10 @@
       "name": "Carole Monnet",
       "rank": 197,
       "age": 24.9,
-      "elo": 1568.5,
-      "hardElo": 1465.9,
-      "clayElo": 1564.4,
-      "grassElo": 1390.2,
+      "elo": 1575.7,
+      "hardElo": 1472.0,
+      "clayElo": 1568.0,
+      "grassElo": 1393.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10466,10 +10466,10 @@
       "name": "Alevtina Ibragimova",
       "rank": 198,
       "age": 21.7,
-      "elo": 1562.6,
-      "hardElo": 1492.1,
-      "clayElo": 1569.5,
-      "grassElo": 1456.3,
+      "elo": 1561.0,
+      "hardElo": 1487.5,
+      "clayElo": 1568.8,
+      "grassElo": 1455.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10519,10 +10519,10 @@
       "name": "Rositsa Dencheva",
       "rank": 199,
       "age": 19.7,
-      "elo": 1535.2,
-      "hardElo": 1406.5,
-      "clayElo": 1546.3,
-      "grassElo": 1442.6,
+      "elo": 1532.8,
+      "hardElo": 1404.2,
+      "clayElo": 1545.1,
+      "grassElo": 1441.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10572,10 +10572,10 @@
       "name": "Julieta Pareja",
       "rank": 200,
       "age": 17.7,
-      "elo": 1687.9,
-      "hardElo": 1664.2,
-      "clayElo": 1593.3,
-      "grassElo": 1519.0,
+      "elo": 1682.3,
+      "hardElo": 1658.0,
+      "clayElo": 1590.5,
+      "grassElo": 1516.1,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10625,10 +10625,10 @@
       "name": "Julia Avdeeva",
       "rank": 201,
       "age": 24.3,
-      "elo": 1438.9,
-      "hardElo": 1409.1,
-      "clayElo": 1435.2,
-      "grassElo": 1359.1,
+      "elo": 1436.8,
+      "hardElo": 1407.0,
+      "clayElo": 1434.2,
+      "grassElo": 1358.1,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10678,63 +10678,10 @@
       "name": "Alicia Dudeney",
       "rank": 202,
       "age": 23.4,
-      "elo": 1526.4,
-      "hardElo": 1508.8,
-      "clayElo": 1378.2,
-      "grassElo": 1387.1,
-      "recent": {
-        "wins": 0,
-        "losses": 0
-      },
-      "h2h": {},
-      "highLevelMatches": 0,
-      "surfaceRecords": {
-        "hard": {
-          "wins": 0,
-          "losses": 0
-        },
-        "clay": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grass": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "levelRecords": {
-        "250": {
-          "wins": 0,
-          "losses": 0
-        },
-        "500": {
-          "wins": 0,
-          "losses": 0
-        },
-        "1000": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grand_slam": {
-          "wins": 0,
-          "losses": 0
-        },
-        "finals": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "rankMissing": 0,
-      "ageMissing": 0
-    },
-    {
-      "name": "Eva Vedder",
-      "rank": 203,
-      "age": 26.9,
-      "elo": 1490.9,
-      "hardElo": 1486.5,
-      "clayElo": 1449.9,
-      "grassElo": 1430.9,
+      "elo": 1526.2,
+      "hardElo": 1508.6,
+      "clayElo": 1378.1,
+      "grassElo": 1387.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10782,12 +10729,12 @@
     },
     {
       "name": "Zhuoxuan Bai",
-      "rank": 204,
+      "rank": 203,
       "age": 23.9,
-      "elo": 1588.2,
-      "hardElo": 1569.5,
-      "clayElo": 1446.4,
-      "grassElo": 1543.6,
+      "elo": 1587.3,
+      "hardElo": 1569.3,
+      "clayElo": 1445.9,
+      "grassElo": 1543.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10835,12 +10782,65 @@
     },
     {
       "name": "Nao Hibino",
-      "rank": 205,
+      "rank": 204,
       "age": 31.8,
-      "elo": 1561.7,
-      "hardElo": 1533.2,
-      "clayElo": 1487.8,
-      "grassElo": 1478.2,
+      "elo": 1560.1,
+      "hardElo": 1530.1,
+      "clayElo": 1486.9,
+      "grassElo": 1477.4,
+      "recent": {
+        "wins": 0,
+        "losses": 0
+      },
+      "h2h": {},
+      "highLevelMatches": 0,
+      "surfaceRecords": {
+        "hard": {
+          "wins": 0,
+          "losses": 0
+        },
+        "clay": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grass": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "levelRecords": {
+        "250": {
+          "wins": 0,
+          "losses": 0
+        },
+        "500": {
+          "wins": 0,
+          "losses": 0
+        },
+        "1000": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grand_slam": {
+          "wins": 0,
+          "losses": 0
+        },
+        "finals": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "rankMissing": 0,
+      "ageMissing": 0
+    },
+    {
+      "name": "Eva Vedder",
+      "rank": 205,
+      "age": 26.9,
+      "elo": 1498.0,
+      "hardElo": 1496.7,
+      "clayElo": 1453.4,
+      "grassElo": 1434.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10890,10 +10890,10 @@
       "name": "Samira De Stefano",
       "rank": 206,
       "age": 22.5,
-      "elo": 1578.2,
-      "hardElo": 1461.9,
-      "clayElo": 1586.8,
-      "grassElo": 1464.1,
+      "elo": 1579.2,
+      "hardElo": 1462.3,
+      "clayElo": 1587.3,
+      "grassElo": 1464.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10943,10 +10943,10 @@
       "name": "Hayu Kinoshita",
       "rank": 207,
       "age": 20.0,
-      "elo": 1415.3,
-      "hardElo": 1400.6,
-      "clayElo": 1270.2,
-      "grassElo": 1371.3,
+      "elo": 1423.3,
+      "hardElo": 1409.7,
+      "clayElo": 1274.2,
+      "grassElo": 1375.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -10996,10 +10996,10 @@
       "name": "Ye Xin Ma",
       "rank": 208,
       "age": 27.4,
-      "elo": 1413.7,
-      "hardElo": 1400.3,
-      "clayElo": 1225.2,
-      "grassElo": 1342.8,
+      "elo": 1418.0,
+      "hardElo": 1404.4,
+      "clayElo": 1227.3,
+      "grassElo": 1345.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11049,10 +11049,10 @@
       "name": "Fiona Crawley",
       "rank": 209,
       "age": 24.7,
-      "elo": 1627.0,
-      "hardElo": 1595.6,
-      "clayElo": 1399.8,
-      "grassElo": 1511.4,
+      "elo": 1627.6,
+      "hardElo": 1596.0,
+      "clayElo": 1400.1,
+      "grassElo": 1511.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11102,63 +11102,10 @@
       "name": "Yeon Woo Ku",
       "rank": 210,
       "age": 23.6,
-      "elo": 1521.2,
-      "hardElo": 1499.9,
-      "clayElo": 1360.2,
-      "grassElo": 1404.1,
-      "recent": {
-        "wins": 0,
-        "losses": 0
-      },
-      "h2h": {},
-      "highLevelMatches": 0,
-      "surfaceRecords": {
-        "hard": {
-          "wins": 0,
-          "losses": 0
-        },
-        "clay": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grass": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "levelRecords": {
-        "250": {
-          "wins": 0,
-          "losses": 0
-        },
-        "500": {
-          "wins": 0,
-          "losses": 0
-        },
-        "1000": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grand_slam": {
-          "wins": 0,
-          "losses": 0
-        },
-        "finals": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "rankMissing": 0,
-      "ageMissing": 0
-    },
-    {
-      "name": "Mona Barthel",
-      "rank": 211,
-      "age": 36.3,
-      "elo": 1543.4,
-      "hardElo": 1514.7,
-      "clayElo": 1514.2,
-      "grassElo": 1382.6,
+      "elo": 1514.6,
+      "hardElo": 1493.7,
+      "clayElo": 1356.9,
+      "grassElo": 1400.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11206,12 +11153,65 @@
     },
     {
       "name": "Alicia Herrero Linana",
-      "rank": 212,
+      "rank": 211,
       "age": 27.9,
-      "elo": 1575.4,
-      "hardElo": 1395.7,
-      "clayElo": 1562.3,
-      "grassElo": 1462.7,
+      "elo": 1576.5,
+      "hardElo": 1396.8,
+      "clayElo": 1562.8,
+      "grassElo": 1463.2,
+      "recent": {
+        "wins": 0,
+        "losses": 0
+      },
+      "h2h": {},
+      "highLevelMatches": 0,
+      "surfaceRecords": {
+        "hard": {
+          "wins": 0,
+          "losses": 0
+        },
+        "clay": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grass": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "levelRecords": {
+        "250": {
+          "wins": 0,
+          "losses": 0
+        },
+        "500": {
+          "wins": 0,
+          "losses": 0
+        },
+        "1000": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grand_slam": {
+          "wins": 0,
+          "losses": 0
+        },
+        "finals": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "rankMissing": 0,
+      "ageMissing": 0
+    },
+    {
+      "name": "Mona Barthel",
+      "rank": 212,
+      "age": 36.3,
+      "elo": 1542.1,
+      "hardElo": 1515.7,
+      "clayElo": 1513.5,
+      "grassElo": 1381.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11261,10 +11261,10 @@
       "name": "Kyoka Okamura",
       "rank": 213,
       "age": 31.0,
-      "elo": 1537.0,
-      "hardElo": 1515.4,
-      "clayElo": 1373.4,
-      "grassElo": 1531.7,
+      "elo": 1536.7,
+      "hardElo": 1515.3,
+      "clayElo": 1373.2,
+      "grassElo": 1531.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11314,10 +11314,10 @@
       "name": "Hanyu Guo",
       "rank": 214,
       "age": 28.4,
-      "elo": 1624.8,
-      "hardElo": 1597.5,
-      "clayElo": 1554.3,
-      "grassElo": 1472.8,
+      "elo": 1641.2,
+      "hardElo": 1614.0,
+      "clayElo": 1562.5,
+      "grassElo": 1481.1,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11367,10 +11367,10 @@
       "name": "Harmony Tan",
       "rank": 215,
       "age": 29.1,
-      "elo": 1605.3,
-      "hardElo": 1570.8,
-      "clayElo": 1453.0,
-      "grassElo": 1578.9,
+      "elo": 1610.0,
+      "hardElo": 1576.7,
+      "clayElo": 1455.3,
+      "grassElo": 1581.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11420,10 +11420,10 @@
       "name": "Victoria Jimenez Kasintseva",
       "rank": 216,
       "age": 21.2,
-      "elo": 1463.5,
-      "hardElo": 1445.1,
-      "clayElo": 1457.3,
-      "grassElo": 1389.0,
+      "elo": 1475.6,
+      "hardElo": 1458.8,
+      "clayElo": 1463.4,
+      "grassElo": 1395.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11473,10 +11473,10 @@
       "name": "Xiaodi You",
       "rank": 217,
       "age": 30.4,
-      "elo": 1444.6,
-      "hardElo": 1443.9,
-      "clayElo": 1361.7,
-      "grassElo": 1324.1,
+      "elo": 1447.0,
+      "hardElo": 1446.9,
+      "clayElo": 1363.0,
+      "grassElo": 1325.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11526,8 +11526,8 @@
       "name": "Sofya Lansere",
       "rank": 218,
       "age": 26.0,
-      "elo": 1492.1,
-      "hardElo": 1506.8,
+      "elo": 1492.2,
+      "hardElo": 1507.3,
       "clayElo": 1369.9,
       "grassElo": 1421.1,
       "recent": {
@@ -11579,10 +11579,10 @@
       "name": "Iryna Shymanovich",
       "rank": 219,
       "age": 29.4,
-      "elo": 1547.3,
-      "hardElo": 1478.1,
-      "clayElo": 1504.5,
-      "grassElo": 1519.5,
+      "elo": 1539.7,
+      "hardElo": 1468.5,
+      "clayElo": 1500.7,
+      "grassElo": 1515.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11632,63 +11632,10 @@
       "name": "Martha Matoula",
       "rank": 220,
       "age": 29.5,
-      "elo": 1536.3,
-      "hardElo": 1386.6,
-      "clayElo": 1537.0,
-      "grassElo": 1518.1,
-      "recent": {
-        "wins": 0,
-        "losses": 0
-      },
-      "h2h": {},
-      "highLevelMatches": 0,
-      "surfaceRecords": {
-        "hard": {
-          "wins": 0,
-          "losses": 0
-        },
-        "clay": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grass": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "levelRecords": {
-        "250": {
-          "wins": 0,
-          "losses": 0
-        },
-        "500": {
-          "wins": 0,
-          "losses": 0
-        },
-        "1000": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grand_slam": {
-          "wins": 0,
-          "losses": 0
-        },
-        "finals": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "rankMissing": 0,
-      "ageMissing": 0
-    },
-    {
-      "name": "Katherine Sebov",
-      "rank": 221,
-      "age": 27.8,
-      "elo": 1447.3,
-      "hardElo": 1422.9,
-      "clayElo": 1364.8,
-      "grassElo": 1414.5,
+      "elo": 1536.5,
+      "hardElo": 1385.8,
+      "clayElo": 1537.1,
+      "grassElo": 1518.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11736,12 +11683,12 @@
     },
     {
       "name": "Anastasia Gasanova",
-      "rank": 222,
+      "rank": 221,
       "age": 27.4,
-      "elo": 1506.8,
-      "hardElo": 1469.7,
-      "clayElo": 1440.8,
-      "grassElo": 1508.4,
+      "elo": 1517.8,
+      "hardElo": 1480.9,
+      "clayElo": 1446.3,
+      "grassElo": 1513.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11789,12 +11736,12 @@
     },
     {
       "name": "Angela Fita Boluda",
-      "rank": 223,
+      "rank": 222,
       "age": 27.3,
-      "elo": 1454.4,
-      "hardElo": 1371.4,
-      "clayElo": 1426.7,
-      "grassElo": 1371.7,
+      "elo": 1446.0,
+      "hardElo": 1348.0,
+      "clayElo": 1422.5,
+      "grassElo": 1367.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11842,12 +11789,12 @@
     },
     {
       "name": "Kayla Cross",
-      "rank": 224,
+      "rank": 223,
       "age": 21.6,
-      "elo": 1494.1,
-      "hardElo": 1462.0,
-      "clayElo": 1500.6,
-      "grassElo": 1355.8,
+      "elo": 1499.0,
+      "hardElo": 1471.3,
+      "clayElo": 1503.1,
+      "grassElo": 1358.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11895,12 +11842,12 @@
     },
     {
       "name": "Federica Urgesi",
-      "rank": 225,
+      "rank": 224,
       "age": 21.8,
-      "elo": 1495.0,
-      "hardElo": 1479.7,
-      "clayElo": 1441.8,
-      "grassElo": 1422.5,
+      "elo": 1494.5,
+      "hardElo": 1479.0,
+      "clayElo": 1441.5,
+      "grassElo": 1422.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -11948,12 +11895,12 @@
     },
     {
       "name": "Erika Andreeva",
-      "rank": 226,
+      "rank": 225,
       "age": 22.3,
-      "elo": 1571.5,
-      "hardElo": 1535.8,
-      "clayElo": 1517.8,
-      "grassElo": 1447.6,
+      "elo": 1576.3,
+      "hardElo": 1540.5,
+      "clayElo": 1520.2,
+      "grassElo": 1449.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12001,12 +11948,12 @@
     },
     {
       "name": "Kajsa Rinaldo Persson",
-      "rank": 227,
+      "rank": 226,
       "age": 29.0,
-      "elo": 1543.0,
-      "hardElo": 1504.0,
-      "clayElo": 1489.0,
-      "grassElo": 1379.6,
+      "elo": 1553.0,
+      "hardElo": 1514.6,
+      "clayElo": 1494.0,
+      "grassElo": 1384.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12054,12 +12001,12 @@
     },
     {
       "name": "Whitney Osuigwe",
-      "rank": 228,
+      "rank": 227,
       "age": 24.5,
-      "elo": 1444.0,
-      "hardElo": 1410.6,
-      "clayElo": 1431.4,
-      "grassElo": 1307.7,
+      "elo": 1449.8,
+      "hardElo": 1415.8,
+      "clayElo": 1434.3,
+      "grassElo": 1310.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12107,7 +12054,7 @@
     },
     {
       "name": "Varvara Gracheva",
-      "rank": 229,
+      "rank": 228,
       "age": 25.6,
       "elo": 1809.9,
       "hardElo": 1763.2,
@@ -12160,12 +12107,12 @@
     },
     {
       "name": "Justina Mikulskyte",
-      "rank": 230,
+      "rank": 229,
       "age": 30.7,
-      "elo": 1410.4,
-      "hardElo": 1376.6,
-      "clayElo": 1396.7,
-      "grassElo": 1339.5,
+      "elo": 1410.7,
+      "hardElo": 1377.0,
+      "clayElo": 1396.9,
+      "grassElo": 1339.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12213,12 +12160,12 @@
     },
     {
       "name": "Laura Pigossi",
-      "rank": 231,
+      "rank": 230,
       "age": 32.3,
-      "elo": 1473.3,
-      "hardElo": 1419.7,
-      "clayElo": 1461.5,
-      "grassElo": 1334.0,
+      "elo": 1484.1,
+      "hardElo": 1435.6,
+      "clayElo": 1466.9,
+      "grassElo": 1339.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12266,12 +12213,12 @@
     },
     {
       "name": "Ella Seidel",
-      "rank": 232,
+      "rank": 231,
       "age": 21.7,
-      "elo": 1512.5,
-      "hardElo": 1486.5,
-      "clayElo": 1475.4,
-      "grassElo": 1449.2,
+      "elo": 1513.0,
+      "hardElo": 1487.1,
+      "clayElo": 1475.6,
+      "grassElo": 1449.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12319,12 +12266,12 @@
     },
     {
       "name": "Maria Lourdes Carle",
-      "rank": 233,
+      "rank": 232,
       "age": 26.7,
-      "elo": 1467.9,
-      "hardElo": 1435.2,
-      "clayElo": 1449.8,
-      "grassElo": 1374.2,
+      "elo": 1472.2,
+      "hardElo": 1441.2,
+      "clayElo": 1452.0,
+      "grassElo": 1376.3,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12372,12 +12319,12 @@
     },
     {
       "name": "Yuki Naito",
-      "rank": 234,
+      "rank": 233,
       "age": 25.7,
-      "elo": 1377.2,
-      "hardElo": 1367.9,
-      "clayElo": 1268.8,
-      "grassElo": 1333.1,
+      "elo": 1377.7,
+      "hardElo": 1369.2,
+      "clayElo": 1269.1,
+      "grassElo": 1333.4,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12425,12 +12372,12 @@
     },
     {
       "name": "Hannah Klugman",
-      "rank": 235,
+      "rank": 234,
       "age": 17.6,
-      "elo": 1671.8,
-      "hardElo": 1661.0,
-      "clayElo": 1473.7,
-      "grassElo": 1469.1,
+      "elo": 1673.1,
+      "hardElo": 1663.0,
+      "clayElo": 1474.4,
+      "grassElo": 1469.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12478,7 +12425,7 @@
     },
     {
       "name": "Celine Naef",
-      "rank": 236,
+      "rank": 235,
       "age": 21.0,
       "elo": 1648.0,
       "hardElo": 1637.7,
@@ -12531,12 +12478,12 @@
     },
     {
       "name": "Berfu Cengiz",
-      "rank": 237,
+      "rank": 236,
       "age": 27.0,
-      "elo": 1494.0,
-      "hardElo": 1472.7,
-      "clayElo": 1446.0,
-      "grassElo": 1402.3,
+      "elo": 1494.6,
+      "hardElo": 1473.2,
+      "clayElo": 1446.2,
+      "grassElo": 1402.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12584,12 +12531,12 @@
     },
     {
       "name": "Viktoria Hruncakova",
-      "rank": 238,
+      "rank": 237,
       "age": 28.4,
-      "elo": 1497.1,
-      "hardElo": 1462.0,
-      "clayElo": 1442.1,
-      "grassElo": 1431.0,
+      "elo": 1491.7,
+      "hardElo": 1458.5,
+      "clayElo": 1439.3,
+      "grassElo": 1428.2,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12637,12 +12584,12 @@
     },
     {
       "name": "Xinxin Yao",
-      "rank": 239,
+      "rank": 238,
       "age": 23.0,
-      "elo": 1435.1,
-      "hardElo": 1439.0,
-      "clayElo": 1310.7,
-      "grassElo": 1392.6,
+      "elo": 1435.7,
+      "hardElo": 1440.1,
+      "clayElo": 1310.9,
+      "grassElo": 1392.8,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12690,12 +12637,12 @@
     },
     {
       "name": "Luisina Giovannini",
-      "rank": 240,
+      "rank": 239,
       "age": 20.0,
-      "elo": 1476.1,
-      "hardElo": 1311.3,
-      "clayElo": 1458.5,
-      "grassElo": 1391.6,
+      "elo": 1485.0,
+      "hardElo": 1323.3,
+      "clayElo": 1463.0,
+      "grassElo": 1396.0,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12743,12 +12690,12 @@
     },
     {
       "name": "Weronika Falkowska",
-      "rank": 241,
+      "rank": 240,
       "age": 26.4,
-      "elo": 1425.6,
-      "hardElo": 1427.8,
-      "clayElo": 1300.8,
-      "grassElo": 1387.8,
+      "elo": 1425.4,
+      "hardElo": 1427.0,
+      "clayElo": 1300.7,
+      "grassElo": 1387.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12796,12 +12743,12 @@
     },
     {
       "name": "Noemi Basiletti",
-      "rank": 242,
+      "rank": 241,
       "age": 20.6,
-      "elo": 1556.9,
-      "hardElo": 1361.7,
-      "clayElo": 1549.9,
-      "grassElo": 1453.4,
+      "elo": 1557.4,
+      "hardElo": 1362.1,
+      "clayElo": 1550.1,
+      "grassElo": 1453.7,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12849,65 +12796,12 @@
     },
     {
       "name": "Malaika Rapolu",
-      "rank": 243,
+      "rank": 242,
       "age": 23.5,
-      "elo": 1599.9,
-      "hardElo": 1586.5,
-      "clayElo": 1430.1,
-      "grassElo": 1475.0,
-      "recent": {
-        "wins": 0,
-        "losses": 0
-      },
-      "h2h": {},
-      "highLevelMatches": 0,
-      "surfaceRecords": {
-        "hard": {
-          "wins": 0,
-          "losses": 0
-        },
-        "clay": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grass": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "levelRecords": {
-        "250": {
-          "wins": 0,
-          "losses": 0
-        },
-        "500": {
-          "wins": 0,
-          "losses": 0
-        },
-        "1000": {
-          "wins": 0,
-          "losses": 0
-        },
-        "grand_slam": {
-          "wins": 0,
-          "losses": 0
-        },
-        "finals": {
-          "wins": 0,
-          "losses": 0
-        }
-      },
-      "rankMissing": 0,
-      "ageMissing": 0
-    },
-    {
-      "name": "Vivian Wolff",
-      "rank": 244,
-      "age": 28.1,
-      "elo": 1379.7,
-      "hardElo": 1403.8,
-      "clayElo": 1337.8,
-      "grassElo": 1364.9,
+      "elo": 1597.8,
+      "hardElo": 1583.9,
+      "clayElo": 1429.0,
+      "grassElo": 1473.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -12955,12 +12849,12 @@
     },
     {
       "name": "Valentina Ryser",
-      "rank": 245,
+      "rank": 243,
       "age": 25.6,
-      "elo": 1361.1,
-      "hardElo": 1329.8,
-      "clayElo": 1235.9,
-      "grassElo": 1452.0,
+      "elo": 1360.9,
+      "hardElo": 1329.3,
+      "clayElo": 1235.8,
+      "grassElo": 1451.9,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -13008,12 +12902,12 @@
     },
     {
       "name": "Varvara Lepchenko",
-      "rank": 246,
+      "rank": 244,
       "age": 40.5,
-      "elo": 1539.2,
-      "hardElo": 1528.2,
-      "clayElo": 1501.9,
-      "grassElo": 1435.2,
+      "elo": 1545.9,
+      "hardElo": 1536.0,
+      "clayElo": 1505.2,
+      "grassElo": 1438.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -13061,12 +12955,12 @@
     },
     {
       "name": "Katarina Zavatska",
-      "rank": 247,
+      "rank": 245,
       "age": 26.8,
-      "elo": 1503.6,
-      "hardElo": 1446.4,
-      "clayElo": 1491.9,
-      "grassElo": 1413.6,
+      "elo": 1503.5,
+      "hardElo": 1446.1,
+      "clayElo": 1491.8,
+      "grassElo": 1413.5,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -13114,7 +13008,7 @@
     },
     {
       "name": "Alisa Oktiabreva",
-      "rank": 248,
+      "rank": 246,
       "age": 18.2,
       "elo": 1641.3,
       "hardElo": 1491.4,
@@ -13166,13 +13060,66 @@
       "ageMissing": 0
     },
     {
+      "name": "Katherine Sebov",
+      "rank": 247,
+      "age": 27.8,
+      "elo": 1454.6,
+      "hardElo": 1430.5,
+      "clayElo": 1368.4,
+      "grassElo": 1418.1,
+      "recent": {
+        "wins": 0,
+        "losses": 0
+      },
+      "h2h": {},
+      "highLevelMatches": 0,
+      "surfaceRecords": {
+        "hard": {
+          "wins": 0,
+          "losses": 0
+        },
+        "clay": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grass": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "levelRecords": {
+        "250": {
+          "wins": 0,
+          "losses": 0
+        },
+        "500": {
+          "wins": 0,
+          "losses": 0
+        },
+        "1000": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grand_slam": {
+          "wins": 0,
+          "losses": 0
+        },
+        "finals": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "rankMissing": 0,
+      "ageMissing": 0
+    },
+    {
       "name": "Matilde Jorge",
-      "rank": 249,
+      "rank": 248,
       "age": 22.6,
-      "elo": 1447.8,
-      "hardElo": 1432.4,
-      "clayElo": 1330.4,
-      "grassElo": 1398.9,
+      "elo": 1449.2,
+      "hardElo": 1433.7,
+      "clayElo": 1331.1,
+      "grassElo": 1399.6,
       "recent": {
         "wins": 0,
         "losses": 0
@@ -13220,12 +13167,65 @@
     },
     {
       "name": "Yasmine Kabbaj",
-      "rank": 250,
+      "rank": 249,
       "age": 22.7,
-      "elo": 1442.3,
-      "hardElo": 1383.5,
-      "clayElo": 1418.0,
-      "grassElo": 1396.2,
+      "elo": 1441.3,
+      "hardElo": 1383.0,
+      "clayElo": 1417.4,
+      "grassElo": 1395.6,
+      "recent": {
+        "wins": 0,
+        "losses": 0
+      },
+      "h2h": {},
+      "highLevelMatches": 0,
+      "surfaceRecords": {
+        "hard": {
+          "wins": 0,
+          "losses": 0
+        },
+        "clay": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grass": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "levelRecords": {
+        "250": {
+          "wins": 0,
+          "losses": 0
+        },
+        "500": {
+          "wins": 0,
+          "losses": 0
+        },
+        "1000": {
+          "wins": 0,
+          "losses": 0
+        },
+        "grand_slam": {
+          "wins": 0,
+          "losses": 0
+        },
+        "finals": {
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "rankMissing": 0,
+      "ageMissing": 0
+    },
+    {
+      "name": "Lucie Havlickova",
+      "rank": 250,
+      "age": 21.6,
+      "elo": 1547.1,
+      "hardElo": 1528.7,
+      "clayElo": 1486.8,
+      "grassElo": 1436.3,
       "recent": {
         "wins": 0,
         "losses": 0
